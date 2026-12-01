@@ -1,0 +1,27 @@
+{
+  "job": "gated-eval",
+  "args": {
+    "job": "gated-eval",
+    "out_dir": "/content/out/results_v1_1/cifar10_l4_gate_check",
+    "data_root": "/content/data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "dataset": "cifar10",
+    "nets": [
+      "2:42",
+      "4:42",
+      "4:456",
+      "4:789"
+    ],
+    "src_ckpt_dir": "/content/drive/MyDrive/MR604/ckpt_cifar10",
+    "variant": "after",
+    "fn": "<function job_gated_eval at 0x7db8a3f1c540>"
+  },
+  "time_utc": "2026-11-23T02:28:36Z",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA L4",
+  "python": "3.13.16",
+  "host": "9902fa834224",
+  "git": "v1.0"
+}

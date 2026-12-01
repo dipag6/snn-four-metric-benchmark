@@ -1,0 +1,74 @@
+{
+  "tag": "avgpool_qcfs_direct_T2_s123",
+  "pathway": "qcfs",
+  "T": 2,
+  "seed": 123,
+  "encoding": "direct",
+  "accuracy": 89.46,
+  "n_test": 10000,
+  "n_mac_ann": 4241152,
+  "n_params": 422090,
+  "n_spiking_sites": 37770,
+  "spike_rate_per_layer": {
+    "sn1": 0.03866812220982143,
+    "sn2": 0.15466746651785715,
+    "sn3": 0.225650390625
+  },
+  "spike_rate_mean": 0.13966199311755953,
+  "sop_breakdown": {
+    "conv1": {
+      "kind": "MAC",
+      "ops": 451584,
+      "input_spikes": null,
+      "fanout": 288.0
+    },
+    "conv2": {
+      "kind": "MAC",
+      "ops": 7225344,
+      "input_spikes": null,
+      "fanout": 576.0
+    },
+    "fc1": {
+      "kind": "MAC",
+      "ops": 802816,
+      "input_spikes": null,
+      "fanout": 128.0
+    },
+    "fc2": {
+      "kind": "AC",
+      "ops": 577.665,
+      "input_spikes": 57.7665,
+      "fanout": 10.0
+    }
+  },
+  "n_sop": 577.665,
+  "n_mac_residue": 8479744.0,
+  "e_ann_uj": 19.5092992,
+  "e_th_uj": 39.0073422985,
+  "e_si_uj": 39.007914186849995,
+  "reduction_th": 0.500144281830506,
+  "reduction_si": 0.5001369493008371,
+  "pct_saving_th": -99.94230391679059,
+  "pct_saving_si": -99.94523527964547,
+  "encoding_binary": false,
+  "latency_gpu_ms": 0.02006272972655765,
+  "latency_cpu_ms": 5.197704549998434,
+  "latency_neuromorphic_projected_ms": 0.010031364863278824,
+  "warnings": [],
+  "edp_th": 202.74864054825983,
+  "edp_si": 202.7516130549387,
+  "aep_th": 4.111373878261902,
+  "aep_si": 4.111434155293991,
+  "dataset": "fmnist",
+  "pooling": "average",
+  "source_ann_accuracy": 91.83,
+  "conversion_loss_pp": 2.3700000000000045,
+  "input_encoding": "direct",
+  "qcfs_lambdas": [
+    5.338934944702149,
+    4.123834656311035,
+    4.450531052185059
+  ],
+  "energy_comparable": false,
+  "energy_note": "avg-pooled conv2 input is booked as MAC residue; energy fields are a pessimistic bound"
+}

@@ -1,0 +1,33 @@
+{
+  "job": "poolmix",
+  "args": {
+    "job": "poolmix",
+    "out_dir": "results_tier3\\poolmix",
+    "data_root": ".\\data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "ckpt_dir": "checkpoints_tier3\\poolmix",
+    "drive_ckpt_dir": null,
+    "mirror_interval": 600,
+    "dataset": "cifar10",
+    "ks": [
+      0,
+      1,
+      3
+    ],
+    "seeds": [
+      42
+    ],
+    "T": 8,
+    "epochs": 120,
+    "src_ckpt_dir": null,
+    "fn": "<function job_poolmix at 0x00000255F3B344A0>"
+  },
+  "time_utc": "2026-11-28T21:39:42Z",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.13.13",
+  "host": "LT68",
+  "git": "v1.0"
+}

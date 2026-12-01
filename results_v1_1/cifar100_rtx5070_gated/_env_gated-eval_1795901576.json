@@ -1,0 +1,28 @@
+{
+  "job": "gated-eval",
+  "args": {
+    "job": "gated-eval",
+    "out_dir": "results_tier3\\cifar100_rtx5070_gated",
+    "data_root": ".\\data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "dataset": "cifar100",
+    "nets": [
+      "8:789",
+      "4:42",
+      "4:123",
+      "4:789",
+      "2:789"
+    ],
+    "src_ckpt_dir": "checkpoints_tier3\\cifar100",
+    "variant": "after",
+    "fn": "<function job_gated_eval at 0x0000020DCC93DB20>"
+  },
+  "time_utc": "2026-11-28T21:32:56Z",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.13.13",
+  "host": "LT68",
+  "git": "v1.0"
+}

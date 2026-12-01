@@ -1,0 +1,38 @@
+{
+  "job": "windows",
+  "args": {
+    "job": "windows",
+    "out_dir": "results_v1_1\\cifar10_rtx5070_lxt",
+    "data_root": ".\\data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "ckpt_root": "checkpoints_v1_1\\lxt",
+    "datasets": [
+      "cifar10"
+    ],
+    "L": 4,
+    "Ts": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "seeds": [
+      42,
+      123,
+      789
+    ],
+    "encodings": [
+      "direct",
+      "rate"
+    ],
+    "fn": "<function job_windows at 0x000001F65A430360>"
+  },
+  "time_utc": "2026-11-28T13:02:21Z",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.13.13",
+  "host": "LT68",
+  "git": "v1.0"
+}

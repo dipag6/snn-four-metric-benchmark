@@ -1,0 +1,26 @@
+{
+  "job": "cifar-train",
+  "args": {
+    "job": "cifar-train",
+    "out_dir": "results_v1_1\\cifar10_rtx5070_stbp_seeds",
+    "data_root": ".\\data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "ckpt_dir": "checkpoints_v1_1\\cifar10",
+    "drive_ckpt_dir": null,
+    "mirror_interval": 600,
+    "dataset": "cifar10",
+    "runs": [
+      "stbp:16:1337"
+    ],
+    "epochs": 120,
+    "fn": "<function job_cifar_train at 0x000001B457B50400>"
+  },
+  "time_utc": "2026-11-27T07:49:07Z",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.13.13",
+  "host": "LT68",
+  "git": "v1.0"
+}

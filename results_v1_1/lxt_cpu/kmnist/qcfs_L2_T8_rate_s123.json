@@ -1,0 +1,23 @@
+{
+  "accuracy": 69.88,
+  "n_test": 10000,
+  "spike_rate_per_layer": {
+    "sn1": 0.07698212840800382,
+    "sn2": 0.10631838827327807,
+    "sn3": 0.1895521484375
+  },
+  "spike_rate_mean": 0.12428422170626063,
+  "n_sop": 6034584.6236000005,
+  "n_mac_residue": 0.0,
+  "tag": "qcfs_L2_T8_rate_s123",
+  "dataset": "kmnist",
+  "L": 2,
+  "T": 8,
+  "seed": 123,
+  "encoding": "rate",
+  "source_ann_accuracy": 95.02,
+  "conversion_loss_pp": 25.14,
+  "pooling": "spike_max",
+  "source_checkpoint": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T2_s123.pt",
+  "device": "cpu"
+}

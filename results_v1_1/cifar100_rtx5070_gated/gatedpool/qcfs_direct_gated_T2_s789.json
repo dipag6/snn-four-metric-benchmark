@@ -1,0 +1,111 @@
+{
+  "tag": "qcfs_direct_gated_T2_s789",
+  "pathway": "qcfs",
+  "T": 2,
+  "seed": 789,
+  "encoding": "direct",
+  "accuracy": 47.47,
+  "n_test": 10000,
+  "n_mac_ann": 153077760,
+  "n_params": 9540964,
+  "n_spiking_sites": 152164,
+  "spike_rate_per_layer": {
+    "sn1": 0.1881174026489258,
+    "sn2": 0.17108675689697267,
+    "sn3": 0.2437099151611328,
+    "sn4": 0.20383606567382812,
+    "sn5": 0.23614901123046875,
+    "sn6": 0.2517140869140625,
+    "sn7": 0.3221120849609375,
+    "sn8": 0.28623544921875,
+    "sn9": 0.34708603515625
+  },
+  "spike_rate_mean": 0.25000520087348094,
+  "sop_breakdown": {
+    "conv1": {
+      "kind": "MAC",
+      "ops": 3538944,
+      "input_spikes": null,
+      "fanout": 576.0
+    },
+    "conv2": {
+      "kind": "AC",
+      "ops": 11051191.5264,
+      "input_spikes": 9593.0482,
+      "fanout": 1152.0
+    },
+    "conv3": {
+      "kind": "AC",
+      "ops": 11910099.6864,
+      "input_spikes": 5169.3141,
+      "fanout": 2304.0
+    },
+    "conv4": {
+      "kind": "AC",
+      "ops": 18399482.496,
+      "input_spikes": 7985.8865,
+      "fanout": 2304.0
+    },
+    "conv5": {
+      "kind": "AC",
+      "ops": 14701119.4368,
+      "input_spikes": 3190.3471,
+      "fanout": 4608.0
+    },
+    "conv6": {
+      "kind": "AC",
+      "ops": 17828653.3632,
+      "input_spikes": 3869.0654,
+      "fanout": 4608.0
+    },
+    "conv7": {
+      "kind": "AC",
+      "ops": 10246397.6448,
+      "input_spikes": 2223.6106,
+      "fanout": 4608.0
+    },
+    "conv8": {
+      "kind": "AC",
+      "ops": 6079662.0288,
+      "input_spikes": 1319.3711,
+      "fanout": 4608.0
+    },
+    "fc1": {
+      "kind": "AC",
+      "ops": 475042.4064,
+      "input_spikes": 927.8172,
+      "fanout": 512.0
+    },
+    "fc2": {
+      "kind": "AC",
+      "ops": 35541.61,
+      "input_spikes": 355.4161,
+      "fanout": 100.0
+    }
+  },
+  "n_sop": 90727190.1988,
+  "n_mac_residue": 3538944.0,
+  "e_ann_uj": 704.157696,
+  "e_th_uj": 97.93361357892,
+  "e_si_uj": 187.753531875732,
+  "reduction_th": 7.190153311687545,
+  "reduction_si": 3.7504364842844033,
+  "pct_saving_th": 86.09209071558311,
+  "pct_saving_si": 73.33643686034044,
+  "encoding_binary": false,
+  "latency_gpu_ms": 0.09055376563992468,
+  "latency_cpu_ms": 25.13521199929528,
+  "latency_neuromorphic_projected_ms": 0.04527688281996234,
+  "warnings": [],
+  "edp_th": 2461.582139163217,
+  "edp_si": 4719.224827312967,
+  "aep_th": 51.44452721300668,
+  "aep_si": 98.62693029432201,
+  "source_ann_accuracy": 51.04,
+  "conversion_loss_pp": 3.5700000000000003,
+  "input_encoding": "direct",
+  "pooling": "gated_maxpool_rueckauer2017",
+  "source_checkpoint": "checkpoints_tier3\\cifar100\\qcfs_T2_s789.pt",
+  "gate_variant": "after",
+  "gate_impl": "tier2/gated.py"
+}

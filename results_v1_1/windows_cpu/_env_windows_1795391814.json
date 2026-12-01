@@ -1,0 +1,41 @@
+{
+  "job": "windows",
+  "args": {
+    "job": "windows",
+    "out_dir": "/root/w/tier2/results_v1_1/windows",
+    "data_root": "/root/w/tier2/data",
+    "fake_data": false,
+    "allow_cpu": true,
+    "ckpt_root": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints",
+    "datasets": [
+      "mnist",
+      "fmnist",
+      "kmnist"
+    ],
+    "L": 8,
+    "Ts": [
+      16,
+      32,
+      64
+    ],
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      1337
+    ],
+    "encodings": [
+      "direct",
+      "rate"
+    ],
+    "fn": "<function job_windows at 0x7f7d2722c220>"
+  },
+  "time_utc": "2026-11-22T23:56:54Z",
+  "torch": "2.15.0+cpu",
+  "cuda": null,
+  "gpu": null,
+  "python": "3.13.18",
+  "host": "vm",
+  "git": "v1.0"
+}

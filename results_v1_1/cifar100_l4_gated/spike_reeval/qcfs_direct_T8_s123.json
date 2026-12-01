@@ -1,0 +1,109 @@
+{
+  "tag": "qcfs_direct_T8_s123",
+  "pathway": "qcfs_direct",
+  "T": 8,
+  "seed": 123,
+  "encoding": "direct",
+  "accuracy": 38.34,
+  "n_test": 10000,
+  "n_mac_ann": 153077760,
+  "n_params": 9540964,
+  "n_spiking_sites": 152164,
+  "spike_rate_per_layer": {
+    "sn1": 0.10390371685028076,
+    "sn2": 0.09120117416381836,
+    "sn3": 0.12066895294189453,
+    "sn4": 0.05514087219238281,
+    "sn5": 0.08588580932617187,
+    "sn6": 0.0801605224609375,
+    "sn7": 0.13321981201171876,
+    "sn8": 0.153827734375,
+    "sn9": 0.197335498046875
+  },
+  "spike_rate_mean": 0.11348267692989772,
+  "sop_breakdown": {
+    "conv1": {
+      "kind": "MAC",
+      "ops": 14155776,
+      "input_spikes": null,
+      "fanout": 576.0
+    },
+    "conv2": {
+      "kind": "AC",
+      "ops": 36558442.944,
+      "input_spikes": 31734.7595,
+      "fanout": 1152.0
+    },
+    "conv3": {
+      "kind": "AC",
+      "ops": 34926279.552,
+      "input_spikes": 15158.9755,
+      "fanout": 2304.0
+    },
+    "conv4": {
+      "kind": "AC",
+      "ops": 36440803.584,
+      "input_spikes": 15816.321,
+      "fanout": 2304.0
+    },
+    "conv5": {
+      "kind": "AC",
+      "ops": 23814062.8992,
+      "input_spikes": 5167.9824,
+      "fanout": 4608.0
+    },
+    "conv6": {
+      "kind": "AC",
+      "ops": 25936645.9392,
+      "input_spikes": 5628.6124,
+      "fanout": 4608.0
+    },
+    "conv7": {
+      "kind": "AC",
+      "ops": 16798071.8592,
+      "input_spikes": 3645.4149,
+      "fanout": 4608.0
+    },
+    "conv8": {
+      "kind": "AC",
+      "ops": 10057759.0272,
+      "input_spikes": 2182.6734,
+      "fanout": 4608.0
+    },
+    "fc1": {
+      "kind": "AC",
+      "ops": 1079153.8688,
+      "input_spikes": 2107.7224,
+      "fanout": 512.0
+    },
+    "fc2": {
+      "kind": "AC",
+      "ops": 80828.62,
+      "input_spikes": 808.2862,
+      "fanout": 100.0
+    }
+  },
+  "n_sop": 185692048.29360002,
+  "n_mac_residue": 14155776.0,
+  "e_ann_uj": 704.157696,
+  "e_th_uj": 232.23941306424,
+  "e_si_uj": 416.074540874904,
+  "reduction_th": 3.0320335670380896,
+  "reduction_si": 1.6923835198359574,
+  "pct_saving_th": 67.01883478892773,
+  "pct_saving_si": 40.911738487211814,
+  "encoding_binary": false,
+  "latency_gpu_ms": 0.270280753437504,
+  "latency_cpu_ms": 100.46379745999957,
+  "latency_neuromorphic_projected_ms": 0.033785094179688,
+  "warnings": [],
+  "edp_th": 23331.653356314986,
+  "edp_si": 41800.428402718666,
+  "aep_th": 143.1988220954104,
+  "aep_si": 256.5515619034658,
+  "source_ann_accuracy": 63.95,
+  "conversion_loss_pp": 25.61,
+  "input_encoding": "direct",
+  "pooling": "spike_max",
+  "source_checkpoint": "/content/drive/MyDrive/MR604/ckpt_cifar100/qcfs_T8_s123.pt"
+}

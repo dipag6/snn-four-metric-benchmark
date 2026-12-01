@@ -1,0 +1,29 @@
+{
+  "accuracy": 80.33,
+  "n_test": 10000,
+  "spike_rate_per_layer": {
+    "sn1": 0.10477333793640137,
+    "sn2": 0.10232568664550781,
+    "sn3": 0.13468541412353516,
+    "sn4": 0.06021751403808594,
+    "sn5": 0.11389171142578125,
+    "sn6": 0.1409230712890625,
+    "sn7": 0.1475918701171875,
+    "sn8": 0.085840673828125,
+    "sn9": 0.28775546875
+  },
+  "spike_rate_mean": 0.13088941646152075,
+  "n_sop": 105400640.45759998,
+  "n_mac_residue": 7077888.0,
+  "tag": "qcfs_L4_T4_direct_s123",
+  "dataset": "cifar10",
+  "L": 4,
+  "T": 4,
+  "seed": 123,
+  "encoding": "direct",
+  "source_ann_accuracy": 88.78,
+  "conversion_loss_pp": 8.450000000000003,
+  "pooling": "spike_max",
+  "source_checkpoint": "checkpoints_v1_1\\lxt\\cifar10\\qcfs_T4_s123.pt",
+  "device": "cuda"
+}

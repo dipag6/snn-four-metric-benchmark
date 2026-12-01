@@ -1,0 +1,37 @@
+{
+  "job": "avgpool",
+  "args": {
+    "job": "avgpool",
+    "out_dir": "/content/out/results_v1_1/avgpool",
+    "data_root": "/content/data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "ckpt_dir": "/content/ckpt_local/avgpool",
+    "drive_ckpt_dir": null,
+    "mirror_interval": 600,
+    "datasets": [
+      "mnist"
+    ],
+    "Ts": [
+      2,
+      4,
+      8
+    ],
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      1337
+    ],
+    "epochs": 64,
+    "fn": "<function job_avgpool at 0x78bcbba245e0>"
+  },
+  "time_utc": "2026-11-23T01:37:22Z",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "host": "54488276a6fa",
+  "git": "v1.0"
+}

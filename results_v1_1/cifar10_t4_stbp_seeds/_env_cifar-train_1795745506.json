@@ -1,0 +1,26 @@
+{
+  "job": "cifar-train",
+  "args": {
+    "job": "cifar-train",
+    "out_dir": "/content/out/results_v1_1/cifar10_t4_stbp_seeds",
+    "data_root": "/content/data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "ckpt_dir": "/content/ckpt_local/cifar10",
+    "drive_ckpt_dir": null,
+    "mirror_interval": 600,
+    "dataset": "cifar10",
+    "runs": [
+      "stbp:8:456"
+    ],
+    "epochs": 120,
+    "fn": "<function job_cifar_train at 0x7d7d82fd4180>"
+  },
+  "time_utc": "2026-11-27T02:11:46Z",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "host": "ea0bb7e32a35",
+  "git": "v1.0"
+}

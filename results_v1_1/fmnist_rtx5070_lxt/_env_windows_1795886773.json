@@ -1,0 +1,44 @@
+{
+  "job": "windows",
+  "args": {
+    "job": "windows",
+    "out_dir": "results_tier3\\fmnist_lxt",
+    "data_root": ".\\data",
+    "fake_data": false,
+    "allow_cpu": false,
+    "ckpt_root": "checkpoints_tier3\\sources",
+    "datasets": [
+      "fmnist"
+    ],
+    "L": 4,
+    "Ts": [
+      2,
+      4,
+      8
+    ],
+    "seeds": [
+      7,
+      21,
+      99,
+      202,
+      314,
+      555,
+      1001,
+      2024,
+      2718,
+      3141
+    ],
+    "encodings": [
+      "direct",
+      "rate"
+    ],
+    "fn": "<function job_windows at 0x0000023D182A8360>"
+  },
+  "time_utc": "2026-11-28T17:26:12Z",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.13.13",
+  "host": "LT68",
+  "git": "v1.0"
+}

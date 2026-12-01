@@ -1,0 +1,35 @@
+{
+  "job": "lxt-gated",
+  "args": {
+    "ckpt_root": "checkpoints_v1_1\\lxt",
+    "dataset": "cifar10",
+    "Ls": [
+      2,
+      4,
+      8
+    ],
+    "Ts": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "seeds": [
+      42,
+      123,
+      789
+    ],
+    "variant": "after",
+    "out_dir": "results_tier3\\cifar10_lxt_gated",
+    "data_root": ".\\data",
+    "fake_data": false,
+    "allow_cpu": false
+  },
+  "time_utc": "2026-11-29T03:44:55Z",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "python": "3.13.13",
+  "host": "LT68",
+  "git": "v1.0"
+}

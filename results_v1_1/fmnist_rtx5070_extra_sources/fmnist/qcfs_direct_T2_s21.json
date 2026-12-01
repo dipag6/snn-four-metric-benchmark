@@ -1,0 +1,70 @@
+{
+  "tag": "qcfs_direct_T2_s21",
+  "pathway": "qcfs_direct",
+  "T": 2,
+  "seed": 21,
+  "encoding": "direct",
+  "accuracy": 89.36,
+  "n_test": 10000,
+  "n_mac_ann": 4241152,
+  "n_params": 422090,
+  "n_spiking_sites": 37770,
+  "spike_rate_per_layer": {
+    "sn1": 0.04869893176020408,
+    "sn2": 0.19897194674744897,
+    "sn3": 0.2245171875
+  },
+  "spike_rate_mean": 0.157396022002551,
+  "sop_breakdown": {
+    "conv1": {
+      "kind": "MAC",
+      "ops": 451584,
+      "input_spikes": null,
+      "fanout": 288.0
+    },
+    "conv2": {
+      "kind": "AC",
+      "ops": 863299.296,
+      "input_spikes": 1498.7835,
+      "fanout": 576.0
+    },
+    "fc1": {
+      "kind": "AC",
+      "ops": 366161.4464,
+      "input_spikes": 2860.6363,
+      "fanout": 128.0
+    },
+    "fc2": {
+      "kind": "AC",
+      "ops": 574.764,
+      "input_spikes": 57.4764,
+      "fanout": 10.0
+    }
+  },
+  "n_sop": 1230035.5063999998,
+  "n_mac_residue": 451584.0,
+  "e_ann_uj": 19.5092992,
+  "e_th_uj": 3.18431835576,
+  "e_si_uj": 4.402053507096,
+  "reduction_th": 6.126679879450598,
+  "reduction_si": 4.43186325848868,
+  "pct_saving_th": 83.67794597275949,
+  "pct_saving_si": 77.43612693634839,
+  "encoding_binary": false,
+  "latency_gpu_ms": 0.014613718749387772,
+  "latency_cpu_ms": 1.316103000426665,
+  "latency_neuromorphic_projected_ms": 0.007306859374693886,
+  "warnings": [],
+  "edp_th": 4.19089094232944,
+  "edp_si": 5.7935558287277695,
+  "aep_th": 0.33881147305286413,
+  "aep_si": 0.4683784931550147,
+  "source_ann_accuracy": 91.23,
+  "conversion_loss_pp": 1.8700000000000045,
+  "input_encoding": "direct",
+  "qcfs_lambdas": [
+    5.285326527191162,
+    3.647282885147095,
+    4.4317646489868165
+  ]
+}

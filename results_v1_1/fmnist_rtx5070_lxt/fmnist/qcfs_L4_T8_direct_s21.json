@@ -1,0 +1,23 @@
+{
+  "accuracy": 90.6,
+  "n_test": 10000,
+  "spike_rate_per_layer": {
+    "sn1": 0.06694637426259566,
+    "sn2": 0.17611247309470662,
+    "sn3": 0.2234306640625
+  },
+  "spike_rate_mean": 0.15549650380660077,
+  "n_sop": 5725284.9156,
+  "n_mac_residue": 1806336.0,
+  "tag": "qcfs_L4_T8_direct_s21",
+  "dataset": "fmnist",
+  "L": 4,
+  "T": 8,
+  "seed": 21,
+  "encoding": "direct",
+  "source_ann_accuracy": 92.01,
+  "conversion_loss_pp": 1.4100000000000108,
+  "pooling": "spike_max",
+  "source_checkpoint": "checkpoints_tier3\\sources\\fmnist\\qcfs_T4_s21.pt",
+  "device": "cuda"
+}

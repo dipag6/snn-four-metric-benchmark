@@ -47,7 +47,47 @@ The T4 networks are a separate training of the grid: the training history stored
 
 Check value: the mean `edp_th` of `results/primary_rtx5070/stbp_T4_s*.json` is 6.9968 (thesis Table F.3: 6.997).
 
-Trained weights are not in the git tree. The MNIST checkpoints of the primary grid, the A100 replication, the T4 grid, the quarantined 17 August run and the diagnostic arms, and the checkpoints of the MNIST-family grid, are assets of the [v1.0 release](https://github.com/dipag6/snn-four-metric-benchmark/releases/tag/v1.0); its `MANIFEST.md` maps each checkpoint to its result file and lists what the release does not contain.
+Trained weights are not in the git tree. The v1.1 release carries the weights of 308 networks as three assets, every network whose final checkpoint could be found, from the thesis grids and their A100 and T4 replications to the networks trained for the journal paper. Each file was matched to its per-run record before release, by the training history stored in both wherever the record has one. [`docs/WEIGHTS.md`](docs/WEIGHTS.md) lists what is released, how each file was checked, and the 72 networks whose weights did not survive: 20 of the 48 networks of the published CIFAR grids, lost to a fault in synchronising the project archive with Google Drive, and 52 networks trained on Colab for the journal paper without a copy to Drive. Three more CIFAR checkpoints stop short of their final epoch (CIFAR-10 `qcfs_T2_s42` at epoch 98 and `qcfs_T4_s456` at epoch 113, CIFAR-100 `qcfs_T2_s789` at epoch 52, of 120) and are not released. Every record was written when its network finished training, so no reported number depends on the missing files. `tier2/weights/check_weights.py` checks downloaded assets against the manifest and the records.
+
+## v1.1: experiments added for the journal paper
+
+The journal paper *Two Mechanisms Behind the Residual Accuracy Loss in ANN-to-SNN Conversion* adds experiments
+that were run after the thesis was submitted. Their code is in `tier2/` and their per-run records in
+`results_v1_1/`. `tier2/PREDICTIONS.md`, `tier2/PREDICTIONS_tier3.md` and `tier2/PREDICTIONS_tier3D.md` are the
+predictions written before those runs, reproduced unchanged, and `tier2/RESULTS_v1_1.md` gives each outcome.
+`MANIFEST_v1.1.md` lists every folder.
+
+| Folder | Platform | Paper | Records |
+|---|---|---|---|
+| `results_v1_1/lxt_cpu` | CPU, inference only | Section 4, Table 3, Fig. 1: quantisation depth L against timestep count T on the 45 five-seed grid sources, three datasets | 270 |
+| `results_v1_1/avgpool` | NVIDIA T4 (Colab) | Section 5.4, Table 6: sources trained with average pooling | 90 |
+| `results_v1_1/stbp_direct` | RTX 5070 Laptop | Section 5.5, Table 7: direct training at T = 8 with direct-coded input | 15 |
+| `results_v1_1/cifar10_t4_stbp_seeds`, `results_v1_1/cifar10_rtx5070_stbp_seeds` | NVIDIA T4 (Colab), RTX 5070 Laptop | Section 7.1, Table 11: CIFAR-10 direct training at seeds 456 and 1337 | 6 |
+| `results_v1_1/cifar10_l4_retrained` | L4 (Colab) | Section 7.1, Tables 10 and 11: the two lost CIFAR-10 sources trained again, under both pooling rules | 8 |
+| `results_v1_1/cifar100_l4_gated` | L4 (Colab) | Section 7.2, Table 13: both pooling rules on the four surviving CIFAR-100 sources | 8 |
+| `results_v1_1/cifar10_l4_gate_check` | L4 (Colab) | Section 3.3: the re-implemented gate against two published CIFAR-10 records | 4 |
+| `results_v1_1/gate_check_mnistfamily_cpu` | CPU, inference only | Section 3.3: the re-implemented gate against the 45 published shallow-backbone gated records | 1 |
+| `results_v1_1/windows_cpu` | CPU, inference only | Section 6.2: longer windows on the L = 8 sources | 32 |
+| `results_v1_1/fmnist_rtx5070_extra_sources`, `results_v1_1/fmnist_rtx5070_lxt` | RTX 5070 Laptop | Section 4.3: ten more Fashion-MNIST sources per depth and their L × T matrix | 60 + 180 |
+| `results_v1_1/cifar100_rtx5070_retrained`, `results_v1_1/cifar100_rtx5070_gated` | RTX 5070 Laptop | Section 7.2, Table 13: the five lost CIFAR-100 sources trained again, under both pooling rules | 10 + 10 |
+| `results_v1_1/cifar10_rtx5070_lxt_sources`, `results_v1_1/cifar10_rtx5070_lxt` | RTX 5070 Laptop | Section 7.3, Table 14: nine VGG-11 sources at L = 2, 4, 8 and their L × T matrix under spike max pooling | 18 + 72 |
+| `results_v1_1/cifar10_rtx5070_lxt_gated` | RTX 5070 Laptop | Section 7.3, Table 14: the same nine sources under the gated rule | 36 |
+| `results_v1_1/cifar10_rtx5070_poolmix` | RTX 5070 Laptop | Section 7.4, Table 15: the pooling-stage dose test | 24 |
+
+| Path | Contents |
+|---|---|
+| `tier2/jobs.py` | every job (average-pooling sources, direct-input direct training, CIFAR training, gated evaluation, windows, QCFS source training, the pooling-stage dose test) |
+| `tier2/poolmix.py`, `tier2/lxt_gated.py` | VGG-11 with max pooling at only the deepest k stages; the gated rule across the VGG-11 L × T matrix |
+| `tier2/gated.py` | gated max pooling, re-implemented: the original implementation was not kept |
+| `tier2/avgpool.py`, `tier2/validate_gate.py`, `tier2/compare_gated.py` | average-pooling backbone; checks of the gate against the published records |
+| `tier2/run_rtx.ps1`, `tier2/scripts/` | drivers for the RTX 5070 and the CPU (`run_tier3.ps1` and `run_tier3d.ps1` wrote to `results_tier3\`; their records are filed here under the names above) |
+| `tier2/colab_driver.py`, `tier2/colab/` | the Colab notebooks, driver and monitor used for the T4 and L4 runs |
+| `tier2/analysis/reproduce_tier2.py` | recomputes every number the paper takes from these records: `python tier2/analysis/reproduce_tier2.py` |
+
+Accuracy, spike counts and modelled energy depend on the machine only through floating-point rounding (at
+most 0.09 pp per network between an L4 and a CPU); latency depends on it heavily, and no latency is compared
+across machines. The energy fields of the average-pooling records are not comparable with the other
+arms (the averaged input to the second convolution is charged as multiply-accumulates) and are not used.
 
 ## Install
 

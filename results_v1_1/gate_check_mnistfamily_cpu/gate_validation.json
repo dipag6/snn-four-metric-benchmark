@@ -1,0 +1,2236 @@
+{
+ "device": "cpu",
+ "torch": "2.15.0+cpu",
+ "gpu": null,
+ "runs": [
+  {
+   "dataset": "mnist",
+   "T": 2,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T2_s42.pt",
+   "epochs_trained": 64,
+   "source": 98.88,
+   "source_pub_rtx": 98.88,
+   "source_pub_l4": 98.85,
+   "spike": {
+    "accuracy": 98.51,
+    "rates": {
+     "sn1": 0.02866612324617347,
+     "sn2": 0.06959533242984695,
+     "sn3": 0.160435546875
+    },
+    "n_sop": 661183.163
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.51,
+    "rates": {
+     "sn1": 0.02866612324617347,
+     "sn2": 0.06959533242984695,
+     "sn3": 0.160435546875
+    },
+    "n_sop": 661183.163
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.66,
+    "rates": {
+     "sn1": 0.02866612324617347,
+     "sn2": 0.0677422193877551,
+     "sn3": 0.149163671875
+    },
+    "n_sop": 626799.1134
+   },
+   "gated_after": {
+    "accuracy": 98.69,
+    "rates": {
+     "sn1": 0.02866612324617347,
+     "sn2": 0.06774109135841837,
+     "sn3": 0.149169140625
+    },
+    "n_sop": 626797.4378
+   },
+   "seconds": 16.4
+  },
+  {
+   "dataset": "mnist",
+   "T": 2,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T2_s123.pt",
+   "epochs_trained": 64,
+   "source": 99.0,
+   "source_pub_rtx": 99.0,
+   "source_pub_l4": 99.09,
+   "spike": {
+    "accuracy": 98.57,
+    "rates": {
+     "sn1": 0.028950944674744898,
+     "sn2": 0.06548446269132653,
+     "sn3": 0.160951953125
+    },
+    "n_sop": 661300.2674
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.57,
+    "rates": {
+     "sn1": 0.028950944674744898,
+     "sn2": 0.06548446269132653,
+     "sn3": 0.160951953125
+    },
+    "n_sop": 661300.2674
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.97,
+    "rates": {
+     "sn1": 0.028950944674744898,
+     "sn2": 0.0634395208864796,
+     "sn3": 0.1497484375
+    },
+    "n_sop": 623657.0136000001
+   },
+   "gated_after": {
+    "accuracy": 98.99,
+    "rates": {
+     "sn1": 0.028950944674744898,
+     "sn2": 0.06343892299107143,
+     "sn3": 0.14976953125
+    },
+    "n_sop": 623656.21
+   },
+   "seconds": 13.4
+  },
+  {
+   "dataset": "mnist",
+   "T": 2,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T2_s456.pt",
+   "epochs_trained": 64,
+   "source": 98.86,
+   "source_pub_rtx": 98.86,
+   "source_pub_l4": 98.84,
+   "spike": {
+    "accuracy": 98.63,
+    "rates": {
+     "sn1": 0.029393823740433672,
+     "sn2": 0.07052294323979592,
+     "sn3": 0.1620703125
+    },
+    "n_sop": 675053.1464000001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.63,
+    "rates": {
+     "sn1": 0.029393823740433672,
+     "sn2": 0.07052294323979592,
+     "sn3": 0.1620703125
+    },
+    "n_sop": 675053.1464000001
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.71,
+    "rates": {
+     "sn1": 0.029393823740433672,
+     "sn2": 0.06810734614158163,
+     "sn3": 0.151058984375
+    },
+    "n_sop": 636010.7622000001
+   },
+   "gated_after": {
+    "accuracy": 98.71,
+    "rates": {
+     "sn1": 0.029393823740433672,
+     "sn2": 0.0681086933992347,
+     "sn3": 0.151059765625
+    },
+    "n_sop": 636012.7226
+   },
+   "seconds": 12.8
+  },
+  {
+   "dataset": "mnist",
+   "T": 2,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T2_s789.pt",
+   "epochs_trained": 64,
+   "source": 98.91,
+   "source_pub_rtx": 98.91,
+   "source_pub_l4": 98.93,
+   "spike": {
+    "accuracy": 98.41,
+    "rates": {
+     "sn1": 0.03145216438137755,
+     "sn2": 0.07200165019132652,
+     "sn3": 0.161044921875
+    },
+    "n_sop": 715785.2094
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.41,
+    "rates": {
+     "sn1": 0.03145216438137755,
+     "sn2": 0.07200165019132652,
+     "sn3": 0.161044921875
+    },
+    "n_sop": 715785.2094
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.73,
+    "rates": {
+     "sn1": 0.03145216438137755,
+     "sn2": 0.06969071667729591,
+     "sn3": 0.148893359375
+    },
+    "n_sop": 676513.0966
+   },
+   "gated_after": {
+    "accuracy": 98.72,
+    "rates": {
+     "sn1": 0.03145216438137755,
+     "sn2": 0.06969082828443877,
+     "sn3": 0.148880078125
+    },
+    "n_sop": 676513.3058000001
+   },
+   "seconds": 13.2
+  },
+  {
+   "dataset": "mnist",
+   "T": 2,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T2_s1337.pt",
+   "epochs_trained": 64,
+   "source": 99.01,
+   "source_pub_rtx": 99.01,
+   "source_pub_l4": 99.03,
+   "spike": {
+    "accuracy": 98.51,
+    "rates": {
+     "sn1": 0.03299658402423469,
+     "sn2": 0.0708137037627551,
+     "sn3": 0.1655578125
+    },
+    "n_sop": 749834.7975999999
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.51,
+    "rates": {
+     "sn1": 0.03299658402423469,
+     "sn2": 0.0708137037627551,
+     "sn3": 0.1655578125
+    },
+    "n_sop": 749834.7975999999
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.77,
+    "rates": {
+     "sn1": 0.03299658203125,
+     "sn2": 0.06839304846938775,
+     "sn3": 0.152612109375
+    },
+    "n_sop": 707556.8246
+   },
+   "gated_after": {
+    "accuracy": 98.77,
+    "rates": {
+     "sn1": 0.03299658402423469,
+     "sn2": 0.06839295280612245,
+     "sn3": 0.152633984375
+    },
+    "n_sop": 707556.6950000001
+   },
+   "seconds": 14.1
+  },
+  {
+   "dataset": "mnist",
+   "T": 4,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T4_s42.pt",
+   "epochs_trained": 64,
+   "source": 99.29,
+   "source_pub_rtx": 99.29,
+   "source_pub_l4": 99.25,
+   "spike": {
+    "accuracy": 97.94,
+    "rates": {
+     "sn1": 0.022718419164540815,
+     "sn2": 0.08218214285714286,
+     "sn3": 0.2037396484375
+    },
+    "n_sop": 1252734.7950000002
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.94,
+    "rates": {
+     "sn1": 0.022718419164540815,
+     "sn2": 0.08218214285714286,
+     "sn3": 0.2037396484375
+    },
+    "n_sop": 1252734.7950000002
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.66,
+    "rates": {
+     "sn1": 0.02271842115752551,
+     "sn2": 0.0774204420440051,
+     "sn3": 0.17733359375
+    },
+    "n_sop": 1097783.1672
+   },
+   "gated_after": {
+    "accuracy": 98.65,
+    "rates": {
+     "sn1": 0.022718419164540815,
+     "sn2": 0.07742057557397959,
+     "sn3": 0.177329296875
+    },
+    "n_sop": 1097783.4652
+   },
+   "seconds": 24.3
+  },
+  {
+   "dataset": "mnist",
+   "T": 4,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T4_s123.pt",
+   "epochs_trained": 64,
+   "source": 99.22,
+   "source_pub_rtx": 99.22,
+   "source_pub_l4": 99.22,
+   "spike": {
+    "accuracy": 98.15,
+    "rates": {
+     "sn1": 0.02345098254145408,
+     "sn2": 0.07746568678252551,
+     "sn3": 0.2122474609375
+    },
+    "n_sop": 1264975.763
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.15,
+    "rates": {
+     "sn1": 0.02345098254145408,
+     "sn2": 0.07746568678252551,
+     "sn3": 0.2122474609375
+    },
+    "n_sop": 1264975.763
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.78,
+    "rates": {
+     "sn1": 0.02345098254145408,
+     "sn2": 0.07252134088010204,
+     "sn3": 0.183927734375
+    },
+    "n_sop": 1100937.2428
+   },
+   "gated_after": {
+    "accuracy": 98.78,
+    "rates": {
+     "sn1": 0.02345098254145408,
+     "sn2": 0.07252320232780612,
+     "sn3": 0.183943359375
+    },
+    "n_sop": 1100941.5468
+   },
+   "seconds": 25.1
+  },
+  {
+   "dataset": "mnist",
+   "T": 4,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T4_s456.pt",
+   "epochs_trained": 64,
+   "source": 99.17,
+   "source_pub_rtx": 99.17,
+   "source_pub_l4": 99.22,
+   "spike": {
+    "accuracy": 98.55,
+    "rates": {
+     "sn1": 0.023159671954719387,
+     "sn2": 0.0704509107940051,
+     "sn3": 0.190389453125
+    },
+    "n_sop": 1249661.4884000001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 98.55,
+    "rates": {
+     "sn1": 0.023159671954719387,
+     "sn2": 0.0704509107940051,
+     "sn3": 0.190389453125
+    },
+    "n_sop": 1249661.4884000001
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.92,
+    "rates": {
+     "sn1": 0.023159671954719387,
+     "sn2": 0.06544722775829082,
+     "sn3": 0.1689806640625
+    },
+    "n_sop": 1090492.1122
+   },
+   "gated_after": {
+    "accuracy": 98.96,
+    "rates": {
+     "sn1": 0.023159671954719387,
+     "sn2": 0.06544789740114795,
+     "sn3": 0.1689736328125
+    },
+    "n_sop": 1090493.3626
+   },
+   "seconds": 27.4
+  },
+  {
+   "dataset": "mnist",
+   "T": 4,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T4_s789.pt",
+   "epochs_trained": 64,
+   "source": 99.15,
+   "source_pub_rtx": 99.15,
+   "source_pub_l4": 99.14,
+   "spike": {
+    "accuracy": 97.86,
+    "rates": {
+     "sn1": 0.025217724609375,
+     "sn2": 0.06906051100127551,
+     "sn3": 0.1999869140625
+    },
+    "n_sop": 1305375.5234
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.86,
+    "rates": {
+     "sn1": 0.025217724609375,
+     "sn2": 0.06906051100127551,
+     "sn3": 0.1999869140625
+    },
+    "n_sop": 1305375.5234
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.63,
+    "rates": {
+     "sn1": 0.025217724609375,
+     "sn2": 0.06417816685267858,
+     "sn3": 0.1755986328125
+    },
+    "n_sop": 1136535.9674
+   },
+   "gated_after": {
+    "accuracy": 98.63,
+    "rates": {
+     "sn1": 0.025217724609375,
+     "sn2": 0.06417685148278061,
+     "sn3": 0.175603515625
+    },
+    "n_sop": 1136531.2308
+   },
+   "seconds": 28.2
+  },
+  {
+   "dataset": "mnist",
+   "T": 4,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T4_s1337.pt",
+   "epochs_trained": 64,
+   "source": 99.06,
+   "source_pub_rtx": 99.06,
+   "source_pub_l4": 99.08,
+   "spike": {
+    "accuracy": 97.97,
+    "rates": {
+     "sn1": 0.032848403619260204,
+     "sn2": 0.07434319993622449,
+     "sn3": 0.2010421875
+    },
+    "n_sop": 1497411.3135999998
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.97,
+    "rates": {
+     "sn1": 0.032848403619260204,
+     "sn2": 0.07434319993622449,
+     "sn3": 0.2010421875
+    },
+    "n_sop": 1497411.3135999998
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.76,
+    "rates": {
+     "sn1": 0.03284840461575255,
+     "sn2": 0.06933679846938776,
+     "sn3": 0.1756591796875
+    },
+    "n_sop": 1320683.8806
+   },
+   "gated_after": {
+    "accuracy": 98.78,
+    "rates": {
+     "sn1": 0.032848403619260204,
+     "sn2": 0.06933677654655612,
+     "sn3": 0.1756607421875
+    },
+    "n_sop": 1320683.3573999999
+   },
+   "seconds": 25.0
+  },
+  {
+   "dataset": "mnist",
+   "T": 8,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T8_s42.pt",
+   "epochs_trained": 64,
+   "source": 99.2,
+   "source_pub_rtx": 99.2,
+   "source_pub_l4": 99.22,
+   "spike": {
+    "accuracy": 97.12,
+    "rates": {
+     "sn1": 0.04767958785076531,
+     "sn2": 0.09602053172831633,
+     "sn3": 0.191796484375
+    },
+    "n_sop": 3448847.2152
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.12,
+    "rates": {
+     "sn1": 0.04767958785076531,
+     "sn2": 0.09602053172831633,
+     "sn3": 0.191796484375
+    },
+    "n_sop": 3448847.2152
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.23,
+    "rates": {
+     "sn1": 0.04767958685427296,
+     "sn2": 0.0909023945711097,
+     "sn3": 0.15270634765625
+    },
+    "n_sop": 2977098.7658
+   },
+   "gated_after": {
+    "accuracy": 98.25,
+    "rates": {
+     "sn1": 0.04767958785076531,
+     "sn2": 0.09090273038903061,
+     "sn3": 0.15270615234375
+    },
+    "n_sop": 2977099.5574000003
+   },
+   "seconds": 46.6
+  },
+  {
+   "dataset": "mnist",
+   "T": 8,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T8_s123.pt",
+   "epochs_trained": 64,
+   "source": 99.3,
+   "source_pub_rtx": 99.3,
+   "source_pub_l4": 99.31,
+   "spike": {
+    "accuracy": 97.6,
+    "rates": {
+     "sn1": 0.03940080267458546,
+     "sn2": 0.09179184470663265,
+     "sn3": 0.20840732421875
+    },
+    "n_sop": 3268826.2574000005
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.6,
+    "rates": {
+     "sn1": 0.03940080267458546,
+     "sn2": 0.09179184470663265,
+     "sn3": 0.20840732421875
+    },
+    "n_sop": 3268826.2574000005
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.88,
+    "rates": {
+     "sn1": 0.03940079968510842,
+     "sn2": 0.08546005560427296,
+     "sn3": 0.16214189453125
+    },
+    "n_sop": 2747131.821
+   },
+   "gated_after": {
+    "accuracy": 98.89,
+    "rates": {
+     "sn1": 0.03940080267458546,
+     "sn2": 0.08545987224968113,
+     "sn3": 0.16214189453125
+    },
+    "n_sop": 2747134.1954
+   },
+   "seconds": 46.9
+  },
+  {
+   "dataset": "mnist",
+   "T": 8,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T8_s456.pt",
+   "epochs_trained": 64,
+   "source": 99.38,
+   "source_pub_rtx": 99.38,
+   "source_pub_l4": 99.37,
+   "spike": {
+    "accuracy": 97.32,
+    "rates": {
+     "sn1": 0.03829585658482143,
+     "sn2": 0.09562495814732143,
+     "sn3": 0.19300966796875
+    },
+    "n_sop": 3245787.139
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.32,
+    "rates": {
+     "sn1": 0.03829585658482143,
+     "sn2": 0.09562495814732143,
+     "sn3": 0.19300966796875
+    },
+    "n_sop": 3245787.139
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.74,
+    "rates": {
+     "sn1": 0.03829585608657526,
+     "sn2": 0.0889176249601403,
+     "sn3": 0.15349765625
+    },
+    "n_sop": 2735819.2784
+   },
+   "gated_after": {
+    "accuracy": 98.75,
+    "rates": {
+     "sn1": 0.03829585658482143,
+     "sn2": 0.08891794882015307,
+     "sn3": 0.1534896484375
+    },
+    "n_sop": 2735824.0284
+   },
+   "seconds": 189.9
+  },
+  {
+   "dataset": "mnist",
+   "T": 8,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T8_s789.pt",
+   "epochs_trained": 64,
+   "source": 99.27,
+   "source_pub_rtx": 99.27,
+   "source_pub_l4": 99.27,
+   "spike": {
+    "accuracy": 97.34,
+    "rates": {
+     "sn1": 0.04252703234614158,
+     "sn2": 0.0876006517059949,
+     "sn3": 0.19168759765625
+    },
+    "n_sop": 3376369.0058000004
+   },
+   "spike_pub_rtx": {
+    "accuracy": 97.34,
+    "rates": {
+     "sn1": 0.04252703234614158,
+     "sn2": 0.0876006517059949,
+     "sn3": 0.19168759765625
+    },
+    "n_sop": 3376369.0058000004
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.72,
+    "rates": {
+     "sn1": 0.042527034339126274,
+     "sn2": 0.08142314552774235,
+     "sn3": 0.15005419921875
+    },
+    "n_sop": 2853147.7934000003
+   },
+   "gated_after": {
+    "accuracy": 98.71,
+    "rates": {
+     "sn1": 0.04252703234614158,
+     "sn2": 0.0814239277742347,
+     "sn3": 0.1500560546875
+    },
+    "n_sop": 2853151.1212
+   },
+   "seconds": 202.6
+  },
+  {
+   "dataset": "mnist",
+   "T": 8,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/mnist/qcfs_T8_s1337.pt",
+   "epochs_trained": 64,
+   "source": 99.16,
+   "source_pub_rtx": 99.16,
+   "source_pub_l4": 99.16,
+   "spike": {
+    "accuracy": 95.66,
+    "rates": {
+     "sn1": 0.04422753358179209,
+     "sn2": 0.08852332389987246,
+     "sn3": 0.20298056640625
+    },
+    "n_sop": 3506799.2698000004
+   },
+   "spike_pub_rtx": {
+    "accuracy": 95.66,
+    "rates": {
+     "sn1": 0.04422753358179209,
+     "sn2": 0.08852332389987246,
+     "sn3": 0.20298056640625
+    },
+    "n_sop": 3506799.2698000004
+   },
+   "gated_pub_l4": {
+    "accuracy": 98.56,
+    "rates": {
+     "sn1": 0.04422753408003827,
+     "sn2": 0.08219427614795918,
+     "sn3": 0.1564216796875
+    },
+    "n_sop": 2968474.2572000003
+   },
+   "gated_after": {
+    "accuracy": 98.55,
+    "rates": {
+     "sn1": 0.04422753358179209,
+     "sn2": 0.08219363440688776,
+     "sn3": 0.15641982421875
+    },
+    "n_sop": 2968468.9070000006
+   },
+   "seconds": 177.3
+  },
+  {
+   "dataset": "fmnist",
+   "T": 2,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T2_s42.pt",
+   "epochs_trained": 64,
+   "source": 91.05,
+   "source_pub_rtx": 91.05,
+   "source_pub_l4": 91.15,
+   "spike": {
+    "accuracy": 89.57,
+    "rates": {
+     "sn1": 0.05002162786989796,
+     "sn2": 0.18945821508290817,
+     "sn3": 0.22306484375
+    },
+    "n_sop": 1251290.0476000002
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.57,
+    "rates": {
+     "sn1": 0.05002162786989796,
+     "sn2": 0.18945821508290817,
+     "sn3": 0.22306484375
+    },
+    "n_sop": 1251290.0476000002
+   },
+   "gated_pub_l4": {
+    "accuracy": 89.61,
+    "rates": {
+     "sn1": 0.05002162986288265,
+     "sn2": 0.18836747050382652,
+     "sn3": 0.21702109375
+    },
+    "n_sop": 1199451.0812
+   },
+   "gated_after": {
+    "accuracy": 89.62,
+    "rates": {
+     "sn1": 0.05002162786989796,
+     "sn2": 0.18837191485969387,
+     "sn3": 0.217015625
+    },
+    "n_sop": 1199456.2704
+   },
+   "seconds": 42.6
+  },
+  {
+   "dataset": "fmnist",
+   "T": 2,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T2_s123.pt",
+   "epochs_trained": 64,
+   "source": 91.33,
+   "source_pub_rtx": 91.33,
+   "source_pub_l4": 91.51,
+   "spike": {
+    "accuracy": 89.54,
+    "rates": {
+     "sn1": 0.048652226163903065,
+     "sn2": 0.20535993702168368,
+     "sn3": 0.226869921875
+    },
+    "n_sop": 1239045.8238000001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.54,
+    "rates": {
+     "sn1": 0.048652226163903065,
+     "sn2": 0.20535993702168368,
+     "sn3": 0.226869921875
+    },
+    "n_sop": 1239045.8238000001
+   },
+   "gated_pub_l4": {
+    "accuracy": 89.75,
+    "rates": {
+     "sn1": 0.04865222417091837,
+     "sn2": 0.20438399633290816,
+     "sn3": 0.2231328125
+    },
+    "n_sop": 1191156.9352
+   },
+   "gated_after": {
+    "accuracy": 89.74,
+    "rates": {
+     "sn1": 0.048652226163903065,
+     "sn2": 0.20437956792091835,
+     "sn3": 0.22313046875
+    },
+    "n_sop": 1191149.9148000001
+   },
+   "seconds": 13.3
+  },
+  {
+   "dataset": "fmnist",
+   "T": 2,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T2_s456.pt",
+   "epochs_trained": 64,
+   "source": 91.03,
+   "source_pub_rtx": 91.03,
+   "source_pub_l4": 91.08,
+   "spike": {
+    "accuracy": 88.98,
+    "rates": {
+     "sn1": 0.06093834901147959,
+     "sn2": 0.2039428770727041,
+     "sn3": 0.2352328125
+    },
+    "n_sop": 1308964.852
+   },
+   "spike_pub_rtx": {
+    "accuracy": 88.98,
+    "rates": {
+     "sn1": 0.06093834901147959,
+     "sn2": 0.2039428770727041,
+     "sn3": 0.2352328125
+    },
+    "n_sop": 1308964.852
+   },
+   "gated_pub_l4": {
+    "accuracy": 89.21,
+    "rates": {
+     "sn1": 0.06093835299744898,
+     "sn2": 0.20318367346938776,
+     "sn3": 0.231702734375
+    },
+    "n_sop": 1265014.3302
+   },
+   "gated_after": {
+    "accuracy": 89.25,
+    "rates": {
+     "sn1": 0.06093834901147959,
+     "sn2": 0.2031825215242347,
+     "sn3": 0.231701171875
+    },
+    "n_sop": 1265012.1438
+   },
+   "seconds": 34.9
+  },
+  {
+   "dataset": "fmnist",
+   "T": 2,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T2_s789.pt",
+   "epochs_trained": 64,
+   "source": 91.98,
+   "source_pub_rtx": 91.98,
+   "source_pub_l4": 91.92,
+   "spike": {
+    "accuracy": 89.28,
+    "rates": {
+     "sn1": 0.05499139628507653,
+     "sn2": 0.18576675302933673,
+     "sn3": 0.221919921875
+    },
+    "n_sop": 1294490.8414
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.28,
+    "rates": {
+     "sn1": 0.05499139628507653,
+     "sn2": 0.18576675302933673,
+     "sn3": 0.221919921875
+    },
+    "n_sop": 1294490.8414
+   },
+   "gated_pub_l4": {
+    "accuracy": 89.54,
+    "rates": {
+     "sn1": 0.05499139628507653,
+     "sn2": 0.18471317761479591,
+     "sn3": 0.217756640625
+    },
+    "n_sop": 1242603.4858
+   },
+   "gated_after": {
+    "accuracy": 89.46,
+    "rates": {
+     "sn1": 0.05499139628507653,
+     "sn2": 0.18471421795280613,
+     "sn3": 0.217775390625
+    },
+    "n_sop": 1242605.9849999999
+   },
+   "seconds": 16.4
+  },
+  {
+   "dataset": "fmnist",
+   "T": 2,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T2_s1337.pt",
+   "epochs_trained": 64,
+   "source": 91.33,
+   "source_pub_rtx": 91.33,
+   "source_pub_l4": 91.57,
+   "spike": {
+    "accuracy": 90.29,
+    "rates": {
+     "sn1": 0.04910115194515306,
+     "sn2": 0.18313113440688775,
+     "sn3": 0.21868984375
+    },
+    "n_sop": 1218746.3612
+   },
+   "spike_pub_rtx": {
+    "accuracy": 90.29,
+    "rates": {
+     "sn1": 0.04910115194515306,
+     "sn2": 0.18313113440688775,
+     "sn3": 0.21868984375
+    },
+    "n_sop": 1218746.3612
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.33,
+    "rates": {
+     "sn1": 0.04910115194515306,
+     "sn2": 0.18205051419005103,
+     "sn3": 0.215710546875
+    },
+    "n_sop": 1168405.4862000002
+   },
+   "gated_after": {
+    "accuracy": 90.33,
+    "rates": {
+     "sn1": 0.04910115194515306,
+     "sn2": 0.18204768016581632,
+     "sn3": 0.215684765625
+    },
+    "n_sop": 1168403.129
+   },
+   "seconds": 35.3
+  },
+  {
+   "dataset": "fmnist",
+   "T": 4,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T4_s42.pt",
+   "epochs_trained": 64,
+   "source": 91.96,
+   "source_pub_rtx": 91.96,
+   "source_pub_l4": 91.96,
+   "spike": {
+    "accuracy": 89.2,
+    "rates": {
+     "sn1": 0.04952433932557398,
+     "sn2": 0.1976179069674745,
+     "sn3": 0.2430115234375
+    },
+    "n_sop": 2479189.0574
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.2,
+    "rates": {
+     "sn1": 0.04952433932557398,
+     "sn2": 0.1976179069674745,
+     "sn3": 0.2430115234375
+    },
+    "n_sop": 2479189.0574
+   },
+   "gated_pub_l4": {
+    "accuracy": 89.85,
+    "rates": {
+     "sn1": 0.04952434131855867,
+     "sn2": 0.19473918207908164,
+     "sn3": 0.2304380859375
+    },
+    "n_sop": 2260719.0749999997
+   },
+   "gated_after": {
+    "accuracy": 89.9,
+    "rates": {
+     "sn1": 0.04952433932557398,
+     "sn2": 0.19474200613839285,
+     "sn3": 0.2304525390625
+    },
+    "n_sop": 2260727.8722
+   },
+   "seconds": 46.6
+  },
+  {
+   "dataset": "fmnist",
+   "T": 4,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T4_s123.pt",
+   "epochs_trained": 64,
+   "source": 92.41,
+   "source_pub_rtx": 92.41,
+   "source_pub_l4": 92.35,
+   "spike": {
+    "accuracy": 89.16,
+    "rates": {
+     "sn1": 0.04798309550382653,
+     "sn2": 0.1930570352359694,
+     "sn3": 0.2318212890625
+    },
+    "n_sop": 2554945.229
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.16,
+    "rates": {
+     "sn1": 0.04798309550382653,
+     "sn2": 0.1930570352359694,
+     "sn3": 0.2318212890625
+    },
+    "n_sop": 2554945.229
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.27,
+    "rates": {
+     "sn1": 0.047983094507334186,
+     "sn2": 0.18983194754464286,
+     "sn3": 0.223441796875
+    },
+    "n_sop": 2315341.3212
+   },
+   "gated_after": {
+    "accuracy": 90.26,
+    "rates": {
+     "sn1": 0.04798309550382653,
+     "sn2": 0.18983350406568877,
+     "sn3": 0.223448828125
+    },
+    "n_sop": 2315347.3348000003
+   },
+   "seconds": 24.6
+  },
+  {
+   "dataset": "fmnist",
+   "T": 4,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T4_s456.pt",
+   "epochs_trained": 64,
+   "source": 92.22,
+   "source_pub_rtx": 92.22,
+   "source_pub_l4": 92.11,
+   "spike": {
+    "accuracy": 89.61,
+    "rates": {
+     "sn1": 0.06701953224649235,
+     "sn2": 0.19243601323341836,
+     "sn3": 0.214644140625
+    },
+    "n_sop": 2860003.7332
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.61,
+    "rates": {
+     "sn1": 0.06701953224649235,
+     "sn2": 0.19243601323341836,
+     "sn3": 0.214644140625
+    },
+    "n_sop": 2860003.7332
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.4,
+    "rates": {
+     "sn1": 0.0670195332429847,
+     "sn2": 0.18995929926658164,
+     "sn3": 0.2074708984375
+    },
+    "n_sop": 2631346.2126
+   },
+   "gated_after": {
+    "accuracy": 90.31,
+    "rates": {
+     "sn1": 0.06701953224649235,
+     "sn2": 0.18995923549107144,
+     "sn3": 0.2074521484375
+    },
+    "n_sop": 2631345.1117999996
+   },
+   "seconds": 24.2
+  },
+  {
+   "dataset": "fmnist",
+   "T": 4,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T4_s789.pt",
+   "epochs_trained": 64,
+   "source": 91.82,
+   "source_pub_rtx": 91.82,
+   "source_pub_l4": 91.82,
+   "spike": {
+    "accuracy": 88.47,
+    "rates": {
+     "sn1": 0.06535072843590561,
+     "sn2": 0.1923706393494898,
+     "sn3": 0.23063515625
+    },
+    "n_sop": 2890032.5384
+   },
+   "spike_pub_rtx": {
+    "accuracy": 88.47,
+    "rates": {
+     "sn1": 0.06535072843590561,
+     "sn2": 0.1923706393494898,
+     "sn3": 0.23063515625
+    },
+    "n_sop": 2890032.5384
+   },
+   "gated_pub_l4": {
+    "accuracy": 89.27,
+    "rates": {
+     "sn1": 0.065350732421875,
+     "sn2": 0.1895325514190051,
+     "sn3": 0.2225345703125
+    },
+    "n_sop": 2644182.7306
+   },
+   "gated_after": {
+    "accuracy": 89.33,
+    "rates": {
+     "sn1": 0.06535072843590561,
+     "sn2": 0.18952930285395408,
+     "sn3": 0.222547265625
+    },
+    "n_sop": 2644172.9587999997
+   },
+   "seconds": 23.6
+  },
+  {
+   "dataset": "fmnist",
+   "T": 4,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T4_s1337.pt",
+   "epochs_trained": 64,
+   "source": 91.8,
+   "source_pub_rtx": 91.8,
+   "source_pub_l4": 91.86,
+   "spike": {
+    "accuracy": 89.43,
+    "rates": {
+     "sn1": 0.05309339425223214,
+     "sn2": 0.1902582389987245,
+     "sn3": 0.2144455078125
+    },
+    "n_sop": 2536609.0394
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.43,
+    "rates": {
+     "sn1": 0.05309339425223214,
+     "sn2": 0.1902582389987245,
+     "sn3": 0.2144455078125
+    },
+    "n_sop": 2536609.0394
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.32,
+    "rates": {
+     "sn1": 0.05309339425223214,
+     "sn2": 0.18669714405293367,
+     "sn3": 0.2099525390625
+    },
+    "n_sop": 2306619.7953999997
+   },
+   "gated_after": {
+    "accuracy": 90.23,
+    "rates": {
+     "sn1": 0.05309339425223214,
+     "sn2": 0.18669764229910715,
+     "sn3": 0.2099603515625
+    },
+    "n_sop": 2306621.7618
+   },
+   "seconds": 24.0
+  },
+  {
+   "dataset": "fmnist",
+   "T": 8,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T8_s42.pt",
+   "epochs_trained": 64,
+   "source": 92.16,
+   "source_pub_rtx": 92.16,
+   "source_pub_l4": 92.1,
+   "spike": {
+    "accuracy": 89.43,
+    "rates": {
+     "sn1": 0.058621452487244895,
+     "sn2": 0.15470075035873723,
+     "sn3": 0.17623564453125
+    },
+    "n_sop": 5156070.9378
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.43,
+    "rates": {
+     "sn1": 0.058621452487244895,
+     "sn2": 0.15470075035873723,
+     "sn3": 0.17623564453125
+    },
+    "n_sop": 5156070.9378
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.6,
+    "rates": {
+     "sn1": 0.05862145149075255,
+     "sn2": 0.15092920719068878,
+     "sn3": 0.16513212890625
+    },
+    "n_sop": 4482446.5306
+   },
+   "gated_after": {
+    "accuracy": 90.67,
+    "rates": {
+     "sn1": 0.058621452487244895,
+     "sn2": 0.1509296745455995,
+     "sn3": 0.1651326171875
+    },
+    "n_sop": 4482450.926
+   },
+   "seconds": 43.0
+  },
+  {
+   "dataset": "fmnist",
+   "T": 8,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T8_s123.pt",
+   "epochs_trained": 64,
+   "source": 92.4,
+   "source_pub_rtx": 92.4,
+   "source_pub_l4": 92.29,
+   "spike": {
+    "accuracy": 90.15,
+    "rates": {
+     "sn1": 0.05701042081871811,
+     "sn2": 0.14626551638233418,
+     "sn3": 0.17572177734375
+    },
+    "n_sop": 5247262.7957999995
+   },
+   "spike_pub_rtx": {
+    "accuracy": 90.15,
+    "rates": {
+     "sn1": 0.05701042081871811,
+     "sn2": 0.14626551638233418,
+     "sn3": 0.17572177734375
+    },
+    "n_sop": 5247262.7957999995
+   },
+   "gated_pub_l4": {
+    "accuracy": 91.22,
+    "rates": {
+     "sn1": 0.05701041932397959,
+     "sn2": 0.14257029854910713,
+     "sn3": 0.1680390625
+    },
+    "n_sop": 4531996.7072
+   },
+   "gated_after": {
+    "accuracy": 91.27,
+    "rates": {
+     "sn1": 0.05701042081871811,
+     "sn2": 0.1425701959103954,
+     "sn3": 0.16803779296875
+    },
+    "n_sop": 4531996.3166000005
+   },
+   "seconds": 41.8
+  },
+  {
+   "dataset": "fmnist",
+   "T": 8,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T8_s456.pt",
+   "epochs_trained": 64,
+   "source": 92.34,
+   "source_pub_rtx": 92.34,
+   "source_pub_l4": 92.22,
+   "spike": {
+    "accuracy": 89.25,
+    "rates": {
+     "sn1": 0.06320759177694515,
+     "sn2": 0.1507323860012755,
+     "sn3": 0.16169482421875
+    },
+    "n_sop": 5391607.211
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.25,
+    "rates": {
+     "sn1": 0.06320759177694515,
+     "sn2": 0.1507323860012755,
+     "sn3": 0.16169482421875
+    },
+    "n_sop": 5391607.211
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.86,
+    "rates": {
+     "sn1": 0.0632075927734375,
+     "sn2": 0.1462573690609056,
+     "sn3": 0.15542333984375
+    },
+    "n_sop": 4681093.800600001
+   },
+   "gated_after": {
+    "accuracy": 90.87,
+    "rates": {
+     "sn1": 0.06320759177694515,
+     "sn2": 0.14625527244100767,
+     "sn3": 0.1554328125
+    },
+    "n_sop": 4681085.1488
+   },
+   "seconds": 42.8
+  },
+  {
+   "dataset": "fmnist",
+   "T": 8,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T8_s789.pt",
+   "epochs_trained": 64,
+   "source": 92.13,
+   "source_pub_rtx": 92.13,
+   "source_pub_l4": 92.25,
+   "spike": {
+    "accuracy": 88.53,
+    "rates": {
+     "sn1": 0.0609431057676977,
+     "sn2": 0.148218212890625,
+     "sn3": 0.18415380859375
+    },
+    "n_sop": 5281769.5558
+   },
+   "spike_pub_rtx": {
+    "accuracy": 88.53,
+    "rates": {
+     "sn1": 0.0609431057676977,
+     "sn2": 0.148218212890625,
+     "sn3": 0.18415380859375
+    },
+    "n_sop": 5281769.5558
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.41,
+    "rates": {
+     "sn1": 0.06094310825892857,
+     "sn2": 0.14450995196906888,
+     "sn3": 0.16937412109375
+    },
+    "n_sop": 4587082.103
+   },
+   "gated_after": {
+    "accuracy": 90.44,
+    "rates": {
+     "sn1": 0.0609431057676977,
+     "sn2": 0.14450966099330356,
+     "sn3": 0.16938544921875
+    },
+    "n_sop": 4587081.6494
+   },
+   "seconds": 43.4
+  },
+  {
+   "dataset": "fmnist",
+   "T": 8,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/fmnist/qcfs_T8_s1337.pt",
+   "epochs_trained": 64,
+   "source": 92.16,
+   "source_pub_rtx": 92.16,
+   "source_pub_l4": 92.14,
+   "spike": {
+    "accuracy": 89.51,
+    "rates": {
+     "sn1": 0.05499941206951531,
+     "sn2": 0.14943048270089285,
+     "sn3": 0.17453359375
+    },
+    "n_sop": 5158512.894400001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 89.51,
+    "rates": {
+     "sn1": 0.05499941206951531,
+     "sn2": 0.14943048270089285,
+     "sn3": 0.17453359375
+    },
+    "n_sop": 5158512.894400001
+   },
+   "gated_pub_l4": {
+    "accuracy": 90.8,
+    "rates": {
+     "sn1": 0.05499940957828444,
+     "sn2": 0.1458684968909439,
+     "sn3": 0.16385439453125
+    },
+    "n_sop": 4447064.9666
+   },
+   "gated_after": {
+    "accuracy": 90.77,
+    "rates": {
+     "sn1": 0.05499941206951531,
+     "sn2": 0.14586473014987245,
+     "sn3": 0.1638521484375
+    },
+    "n_sop": 4447037.8012
+   },
+   "seconds": 41.5
+  },
+  {
+   "dataset": "kmnist",
+   "T": 2,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T2_s42.pt",
+   "epochs_trained": 64,
+   "source": 94.83,
+   "source_pub_rtx": 94.83,
+   "source_pub_l4": 94.87,
+   "spike": {
+    "accuracy": 94.18,
+    "rates": {
+     "sn1": 0.03628240194515306,
+     "sn2": 0.08931910475127551,
+     "sn3": 0.197452734375
+    },
+    "n_sop": 887448.2566
+   },
+   "spike_pub_rtx": {
+    "accuracy": 94.18,
+    "rates": {
+     "sn1": 0.03628240194515306,
+     "sn2": 0.08931910475127551,
+     "sn3": 0.197452734375
+    },
+    "n_sop": 887448.2566
+   },
+   "gated_pub_l4": {
+    "accuracy": 94.52,
+    "rates": {
+     "sn1": 0.03628240792410714,
+     "sn2": 0.08712600446428571,
+     "sn3": 0.186060546875
+    },
+    "n_sop": 836831.6302
+   },
+   "gated_after": {
+    "accuracy": 94.5,
+    "rates": {
+     "sn1": 0.03628240194515306,
+     "sn2": 0.08712409917091837,
+     "sn3": 0.186053515625
+    },
+    "n_sop": 836830.729
+   },
+   "seconds": 13.1
+  },
+  {
+   "dataset": "kmnist",
+   "T": 2,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T2_s123.pt",
+   "epochs_trained": 64,
+   "source": 95.02,
+   "source_pub_rtx": 95.02,
+   "source_pub_l4": 95.0,
+   "spike": {
+    "accuracy": 93.63,
+    "rates": {
+     "sn1": 0.03375058195153061,
+     "sn2": 0.0879924186862245,
+     "sn3": 0.201030859375
+    },
+    "n_sop": 813605.9221999999
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.63,
+    "rates": {
+     "sn1": 0.03375058195153061,
+     "sn2": 0.0879924186862245,
+     "sn3": 0.201030859375
+    },
+    "n_sop": 813605.9221999999
+   },
+   "gated_pub_l4": {
+    "accuracy": 94.03,
+    "rates": {
+     "sn1": 0.03375057597257653,
+     "sn2": 0.0855755221619898,
+     "sn3": 0.19070625
+    },
+    "n_sop": 771230.3775999999
+   },
+   "gated_after": {
+    "accuracy": 94.05,
+    "rates": {
+     "sn1": 0.03375058195153061,
+     "sn2": 0.0855745416135204,
+     "sn3": 0.190690234375
+    },
+    "n_sop": 771229.4982000001
+   },
+   "seconds": 13.5
+  },
+  {
+   "dataset": "kmnist",
+   "T": 2,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T2_s456.pt",
+   "epochs_trained": 64,
+   "source": 94.8,
+   "source_pub_rtx": 94.8,
+   "source_pub_l4": 94.84,
+   "spike": {
+    "accuracy": 93.21,
+    "rates": {
+     "sn1": 0.033807609215561224,
+     "sn2": 0.09184088010204082,
+     "sn3": 0.2077515625
+    },
+    "n_sop": 836034.8712
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.21,
+    "rates": {
+     "sn1": 0.033807609215561224,
+     "sn2": 0.09184088010204082,
+     "sn3": 0.2077515625
+    },
+    "n_sop": 836034.8712
+   },
+   "gated_pub_l4": {
+    "accuracy": 93.66,
+    "rates": {
+     "sn1": 0.033807609215561224,
+     "sn2": 0.08853886320153061,
+     "sn3": 0.1965796875
+    },
+    "n_sop": 788864.8311999999
+   },
+   "gated_after": {
+    "accuracy": 93.68,
+    "rates": {
+     "sn1": 0.033807609215561224,
+     "sn2": 0.08854007892219387,
+     "sn3": 0.196586328125
+    },
+    "n_sop": 788867.6642
+   },
+   "seconds": 13.0
+  },
+  {
+   "dataset": "kmnist",
+   "T": 2,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T2_s789.pt",
+   "epochs_trained": 64,
+   "source": 95.13,
+   "source_pub_rtx": 95.13,
+   "source_pub_l4": 95.14,
+   "spike": {
+    "accuracy": 93.47,
+    "rates": {
+     "sn1": 0.03492640306122449,
+     "sn2": 0.08582616788903061,
+     "sn3": 0.1952109375
+    },
+    "n_sop": 844942.3384000001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.47,
+    "rates": {
+     "sn1": 0.03492640306122449,
+     "sn2": 0.08582616788903061,
+     "sn3": 0.1952109375
+    },
+    "n_sop": 844942.3384000001
+   },
+   "gated_pub_l4": {
+    "accuracy": 93.86,
+    "rates": {
+     "sn1": 0.0349264010682398,
+     "sn2": 0.08342883051658163,
+     "sn3": 0.186333984375
+    },
+    "n_sop": 799440.2598
+   },
+   "gated_after": {
+    "accuracy": 93.82,
+    "rates": {
+     "sn1": 0.03492640306122449,
+     "sn2": 0.08342805723852041,
+     "sn3": 0.186339453125
+    },
+    "n_sop": 799440.7089999999
+   },
+   "seconds": 12.3
+  },
+  {
+   "dataset": "kmnist",
+   "T": 2,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T2_s1337.pt",
+   "epochs_trained": 64,
+   "source": 94.84,
+   "source_pub_rtx": 94.84,
+   "source_pub_l4": 94.94,
+   "spike": {
+    "accuracy": 93.06,
+    "rates": {
+     "sn1": 0.03893441685267857,
+     "sn2": 0.0850395527742347,
+     "sn3": 0.200264453125
+    },
+    "n_sop": 911114.5074000001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.06,
+    "rates": {
+     "sn1": 0.03893441685267857,
+     "sn2": 0.0850395527742347,
+     "sn3": 0.200264453125
+    },
+    "n_sop": 911114.5074000001
+   },
+   "gated_pub_l4": {
+    "accuracy": 93.62,
+    "rates": {
+     "sn1": 0.038934412866709185,
+     "sn2": 0.08251433753188775,
+     "sn3": 0.18895625
+    },
+    "n_sop": 862014.2624
+   },
+   "gated_after": {
+    "accuracy": 93.62,
+    "rates": {
+     "sn1": 0.03893441685267857,
+     "sn2": 0.08251572464923469,
+     "sn3": 0.188968359375
+    },
+    "n_sop": 862016.5846
+   },
+   "seconds": 11.1
+  },
+  {
+   "dataset": "kmnist",
+   "T": 4,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T4_s42.pt",
+   "epochs_trained": 64,
+   "source": 95.96,
+   "source_pub_rtx": 95.96,
+   "source_pub_l4": 96.07,
+   "spike": {
+    "accuracy": 94.05,
+    "rates": {
+     "sn1": 0.03536998166454081,
+     "sn2": 0.11084833187181123,
+     "sn3": 0.222928515625
+    },
+    "n_sop": 1927941.4196
+   },
+   "spike_pub_rtx": {
+    "accuracy": 94.05,
+    "rates": {
+     "sn1": 0.03536998166454081,
+     "sn2": 0.11084833187181123,
+     "sn3": 0.222928515625
+    },
+    "n_sop": 1927941.4196
+   },
+   "gated_pub_l4": {
+    "accuracy": 95.05,
+    "rates": {
+     "sn1": 0.035369977678571425,
+     "sn2": 0.10325265266262755,
+     "sn3": 0.1984767578125
+    },
+    "n_sop": 1681405.8713999998
+   },
+   "gated_after": {
+    "accuracy": 95.04,
+    "rates": {
+     "sn1": 0.03536998166454081,
+     "sn2": 0.1032548170440051,
+     "sn3": 0.19847265625
+    },
+    "n_sop": 1681413.1079999998
+   },
+   "seconds": 24.0
+  },
+  {
+   "dataset": "kmnist",
+   "T": 4,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T4_s123.pt",
+   "epochs_trained": 64,
+   "source": 95.83,
+   "source_pub_rtx": 95.83,
+   "source_pub_l4": 95.91,
+   "spike": {
+    "accuracy": 92.74,
+    "rates": {
+     "sn1": 0.03670466657366071,
+     "sn2": 0.11689665178571429,
+     "sn3": 0.212662890625
+    },
+    "n_sop": 2005649.0516
+   },
+   "spike_pub_rtx": {
+    "accuracy": 92.74,
+    "rates": {
+     "sn1": 0.03670466657366071,
+     "sn2": 0.11689665178571429,
+     "sn3": 0.212662890625
+    },
+    "n_sop": 2005649.0516
+   },
+   "gated_pub_l4": {
+    "accuracy": 94.49,
+    "rates": {
+     "sn1": 0.036704665577168366,
+     "sn2": 0.10960272241709183,
+     "sn3": 0.1927333984375
+    },
+    "n_sop": 1740386.7502000001
+   },
+   "gated_after": {
+    "accuracy": 94.47,
+    "rates": {
+     "sn1": 0.03670466657366071,
+     "sn2": 0.10960314692283163,
+     "sn3": 0.1927232421875
+    },
+    "n_sop": 1740387.735
+   },
+   "seconds": 25.0
+  },
+  {
+   "dataset": "kmnist",
+   "T": 4,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T4_s456.pt",
+   "epochs_trained": 64,
+   "source": 95.8,
+   "source_pub_rtx": 95.8,
+   "source_pub_l4": 95.77,
+   "spike": {
+    "accuracy": 93.38,
+    "rates": {
+     "sn1": 0.0314645188934949,
+     "sn2": 0.11166252790178571,
+     "sn3": 0.21341875
+    },
+    "n_sop": 1784888.0255999998
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.38,
+    "rates": {
+     "sn1": 0.0314645188934949,
+     "sn2": 0.11166252790178571,
+     "sn3": 0.21341875
+    },
+    "n_sop": 1784888.0255999998
+   },
+   "gated_pub_l4": {
+    "accuracy": 94.94,
+    "rates": {
+     "sn1": 0.03146451789700255,
+     "sn2": 0.10380980149872449,
+     "sn3": 0.19338125
+    },
+    "n_sop": 1550326.1696
+   },
+   "gated_after": {
+    "accuracy": 94.99,
+    "rates": {
+     "sn1": 0.0314645188934949,
+     "sn2": 0.10381182437818877,
+     "sn3": 0.193380859375
+    },
+    "n_sop": 1550335.1532000003
+   },
+   "seconds": 22.5
+  },
+  {
+   "dataset": "kmnist",
+   "T": 4,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T4_s789.pt",
+   "epochs_trained": 64,
+   "source": 96.16,
+   "source_pub_rtx": 96.16,
+   "source_pub_l4": 96.2,
+   "spike": {
+    "accuracy": 94.44,
+    "rates": {
+     "sn1": 0.036049604392538265,
+     "sn2": 0.11155388632015306,
+     "sn3": 0.2152822265625
+    },
+    "n_sop": 1956144.2610000002
+   },
+   "spike_pub_rtx": {
+    "accuracy": 94.44,
+    "rates": {
+     "sn1": 0.036049604392538265,
+     "sn2": 0.11155388632015306,
+     "sn3": 0.2152822265625
+    },
+    "n_sop": 1956144.2610000002
+   },
+   "gated_pub_l4": {
+    "accuracy": 95.17,
+    "rates": {
+     "sn1": 0.036049604392538265,
+     "sn2": 0.10404941804846939,
+     "sn3": 0.195180078125
+    },
+    "n_sop": 1702493.0244
+   },
+   "gated_after": {
+    "accuracy": 95.17,
+    "rates": {
+     "sn1": 0.036049604392538265,
+     "sn2": 0.10404999601403062,
+     "sn3": 0.1951919921875
+    },
+    "n_sop": 1702496.4197999998
+   },
+   "seconds": 24.2
+  },
+  {
+   "dataset": "kmnist",
+   "T": 4,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T4_s1337.pt",
+   "epochs_trained": 64,
+   "source": 96.01,
+   "source_pub_rtx": 96.01,
+   "source_pub_l4": 96.0,
+   "spike": {
+    "accuracy": 93.49,
+    "rates": {
+     "sn1": 0.03521292749521684,
+     "sn2": 0.10845941485969388,
+     "sn3": 0.2173685546875
+    },
+    "n_sop": 1935567.3654
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.49,
+    "rates": {
+     "sn1": 0.03521292749521684,
+     "sn2": 0.10845941485969388,
+     "sn3": 0.2173685546875
+    },
+    "n_sop": 1935567.3654
+   },
+   "gated_pub_l4": {
+    "accuracy": 94.83,
+    "rates": {
+     "sn1": 0.035212928491709185,
+     "sn2": 0.10093545519770408,
+     "sn3": 0.19460703125
+    },
+    "n_sop": 1681403.2552000002
+   },
+   "gated_after": {
+    "accuracy": 94.84,
+    "rates": {
+     "sn1": 0.03521292749521684,
+     "sn2": 0.10093480149872448,
+     "sn3": 0.1945962890625
+    },
+    "n_sop": 1681400.6530000002
+   },
+   "seconds": 22.1
+  },
+  {
+   "dataset": "kmnist",
+   "T": 8,
+   "seed": 42,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T8_s42.pt",
+   "epochs_trained": 64,
+   "source": 96.23,
+   "source_pub_rtx": 96.23,
+   "source_pub_l4": 96.29,
+   "spike": {
+    "accuracy": 91.51,
+    "rates": {
+     "sn1": 0.07423447813695791,
+     "sn2": 0.09829772500797195,
+     "sn3": 0.2089365234375
+    },
+    "n_sop": 5282907.260399999
+   },
+   "spike_pub_rtx": {
+    "accuracy": 91.51,
+    "rates": {
+     "sn1": 0.07423447813695791,
+     "sn2": 0.09829772500797195,
+     "sn3": 0.2089365234375
+    },
+    "n_sop": 5282907.260399999
+   },
+   "gated_pub_l4": {
+    "accuracy": 94.29,
+    "rates": {
+     "sn1": 0.07423447763871173,
+     "sn2": 0.089283935546875,
+     "sn3": 0.167295703125
+    },
+    "n_sop": 4494966.004000001
+   },
+   "gated_after": {
+    "accuracy": 94.23,
+    "rates": {
+     "sn1": 0.07423447813695791,
+     "sn2": 0.0892841796875,
+     "sn3": 0.167292578125
+    },
+    "n_sop": 4494968.0008000005
+   },
+   "seconds": 43.9
+  },
+  {
+   "dataset": "kmnist",
+   "T": 8,
+   "seed": 123,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T8_s123.pt",
+   "epochs_trained": 64,
+   "source": 96.49,
+   "source_pub_rtx": 96.49,
+   "source_pub_l4": 96.48,
+   "spike": {
+    "accuracy": 93.51,
+    "rates": {
+     "sn1": 0.052987092932876276,
+     "sn2": 0.0959536302216199,
+     "sn3": 0.21110361328125
+    },
+    "n_sop": 4536983.4418
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.51,
+    "rates": {
+     "sn1": 0.052987092932876276,
+     "sn2": 0.0959536302216199,
+     "sn3": 0.21110361328125
+    },
+    "n_sop": 4536983.4418
+   },
+   "gated_pub_l4": {
+    "accuracy": 95.1,
+    "rates": {
+     "sn1": 0.05298709044164541,
+     "sn2": 0.08704143315529336,
+     "sn3": 0.1690720703125
+    },
+    "n_sop": 3776003.3364
+   },
+   "gated_after": {
+    "accuracy": 95.07,
+    "rates": {
+     "sn1": 0.052987092932876276,
+     "sn2": 0.0870405143893495,
+     "sn3": 0.16907861328125
+    },
+    "n_sop": 3775996.5106000006
+   },
+   "seconds": 43.5
+  },
+  {
+   "dataset": "kmnist",
+   "T": 8,
+   "seed": 456,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T8_s456.pt",
+   "epochs_trained": 64,
+   "source": 96.08,
+   "source_pub_rtx": 96.08,
+   "source_pub_l4": 96.24,
+   "spike": {
+    "accuracy": 93.86,
+    "rates": {
+     "sn1": 0.06764054577885842,
+     "sn2": 0.10169707330197704,
+     "sn3": 0.20747412109375
+    },
+    "n_sop": 5170001.879000001
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.86,
+    "rates": {
+     "sn1": 0.06764054577885842,
+     "sn2": 0.10169707330197704,
+     "sn3": 0.20747412109375
+    },
+    "n_sop": 5170001.879000001
+   },
+   "gated_pub_l4": {
+    "accuracy": 95.45,
+    "rates": {
+     "sn1": 0.06764054627710459,
+     "sn2": 0.09171288265306123,
+     "sn3": 0.16774833984375
+    },
+    "n_sop": 4361599.182999999
+   },
+   "gated_after": {
+    "accuracy": 95.5,
+    "rates": {
+     "sn1": 0.06764054577885842,
+     "sn2": 0.09171281489158163,
+     "sn3": 0.167757421875
+    },
+    "n_sop": 4361600.364
+   },
+   "seconds": 44.3
+  },
+  {
+   "dataset": "kmnist",
+   "T": 8,
+   "seed": 789,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T8_s789.pt",
+   "epochs_trained": 64,
+   "source": 96.52,
+   "source_pub_rtx": 96.52,
+   "source_pub_l4": 96.46,
+   "spike": {
+    "accuracy": 93.54,
+    "rates": {
+     "sn1": 0.052896667231345666,
+     "sn2": 0.09517181321747449,
+     "sn3": 0.202159765625
+    },
+    "n_sop": 4626301.604
+   },
+   "spike_pub_rtx": {
+    "accuracy": 93.54,
+    "rates": {
+     "sn1": 0.052896667231345666,
+     "sn2": 0.09517181321747449,
+     "sn3": 0.202159765625
+    },
+    "n_sop": 4626301.604
+   },
+   "gated_pub_l4": {
+    "accuracy": 95.67,
+    "rates": {
+     "sn1": 0.052896665736607146,
+     "sn2": 0.08546970563616071,
+     "sn3": 0.16309482421875
+    },
+    "n_sop": 3836849.8926
+   },
+   "gated_after": {
+    "accuracy": 95.66,
+    "rates": {
+     "sn1": 0.052896667231345666,
+     "sn2": 0.08547175342793367,
+     "sn3": 0.16309296875
+    },
+    "n_sop": 3836863.6144000003
+   },
+   "seconds": 44.3
+  },
+  {
+   "dataset": "kmnist",
+   "T": 8,
+   "seed": 1337,
+   "ckpt": "/mnt/user-data/uploads/thesisdraft/Draftsubmission/Deepak-MR604/Deepak-MR604/SNN-MR604/checkpoints/kmnist/qcfs_T8_s1337.pt",
+   "epochs_trained": 64,
+   "source": 96.39,
+   "source_pub_rtx": 96.39,
+   "source_pub_l4": 96.37,
+   "spike": {
+    "accuracy": 92.43,
+    "rates": {
+     "sn1": 0.05649103206712373,
+     "sn2": 0.09240471241230867,
+     "sn3": 0.20642861328125
+    },
+    "n_sop": 4711111.4802
+   },
+   "spike_pub_rtx": {
+    "accuracy": 92.43,
+    "rates": {
+     "sn1": 0.05649103206712373,
+     "sn2": 0.09240471241230867,
+     "sn3": 0.20642861328125
+    },
+    "n_sop": 4711111.4802
+   },
+   "gated_pub_l4": {
+    "accuracy": 95.28,
+    "rates": {
+     "sn1": 0.05649103206712373,
+     "sn2": 0.08188740632971939,
+     "sn3": 0.1622744140625
+    },
+    "n_sop": 3912901.914
+   },
+   "gated_after": {
+    "accuracy": 95.31,
+    "rates": {
+     "sn1": 0.05649103206712373,
+     "sn2": 0.08188762057557399,
+     "sn3": 0.1622814453125
+    },
+    "n_sop": 3912904.2452
+   },
+   "seconds": 43.1
+  }
+ ],
+ "cells": [
+  {
+   "dataset": "fmnist",
+   "T": 2,
+   "n": 5,
+   "spike_mean": 89.532,
+   "spike_pub_mean": 89.532,
+   "gated_pub_mean": 89.688,
+   "sn1_maxdiff_vs_pub": 3.9859693878874225e-09,
+   "gated_after_mean": 89.67999999999999,
+   "gated_after_diff": -0.008000000000009777,
+   "gated_after_maxrun_diff": 0.0800000000000125
+  },
+  {
+   "dataset": "fmnist",
+   "T": 4,
+   "n": 5,
+   "spike_mean": 89.174,
+   "spike_pub_mean": 89.174,
+   "gated_pub_mean": 90.02199999999999,
+   "sn1_maxdiff_vs_pub": 3.9859693878874225e-09,
+   "gated_after_mean": 90.006,
+   "gated_after_diff": -0.015999999999991132,
+   "gated_after_maxrun_diff": 0.09000000000000341
+  },
+  {
+   "dataset": "fmnist",
+   "T": 8,
+   "n": 5,
+   "spike_mean": 89.37400000000001,
+   "spike_pub_mean": 89.37400000000001,
+   "gated_pub_mean": 90.77799999999999,
+   "sn1_maxdiff_vs_pub": 2.491230867429639e-09,
+   "gated_after_mean": 90.804,
+   "gated_after_diff": 0.02600000000001046,
+   "gated_after_maxrun_diff": 0.07000000000000739
+  },
+  {
+   "dataset": "kmnist",
+   "T": 2,
+   "n": 5,
+   "spike_mean": 93.51,
+   "spike_pub_mean": 93.51,
+   "gated_pub_mean": 93.938,
+   "sn1_maxdiff_vs_pub": 5.978954081831134e-09,
+   "gated_after_mean": 93.934,
+   "gated_after_diff": -0.0040000000000048885,
+   "gated_after_maxrun_diff": 0.04000000000000625
+  },
+  {
+   "dataset": "kmnist",
+   "T": 4,
+   "n": 5,
+   "spike_mean": 93.61999999999999,
+   "spike_pub_mean": 93.61999999999999,
+   "gated_pub_mean": 94.896,
+   "sn1_maxdiff_vs_pub": 3.9859693878874225e-09,
+   "gated_after_mean": 94.902,
+   "gated_after_diff": 0.006000000000000227,
+   "gated_after_maxrun_diff": 0.04999999999999716
+  },
+  {
+   "dataset": "kmnist",
+   "T": 8,
+   "n": 5,
+   "spike_mean": 92.97,
+   "spike_pub_mean": 92.97,
+   "gated_pub_mean": 95.158,
+   "sn1_maxdiff_vs_pub": 2.491230867429639e-09,
+   "gated_after_mean": 95.154,
+   "gated_after_diff": -0.0040000000000048885,
+   "gated_after_maxrun_diff": 0.060000000000002274
+  },
+  {
+   "dataset": "mnist",
+   "T": 2,
+   "n": 5,
+   "spike_mean": 98.526,
+   "spike_pub_mean": 98.526,
+   "gated_pub_mean": 98.768,
+   "sn1_maxdiff_vs_pub": 1.9929846939437112e-09,
+   "gated_after_mean": 98.776,
+   "gated_after_diff": 0.007999999999995566,
+   "gated_after_maxrun_diff": 0.030000000000001137
+  },
+  {
+   "dataset": "mnist",
+   "T": 4,
+   "n": 5,
+   "spike_mean": 98.094,
+   "spike_pub_mean": 98.094,
+   "gated_pub_mean": 98.75,
+   "sn1_maxdiff_vs_pub": 1.9929846939437112e-09,
+   "gated_after_mean": 98.76,
+   "gated_after_diff": 0.010000000000005116,
+   "gated_after_maxrun_diff": 0.03999999999999204
+  },
+  {
+   "dataset": "mnist",
+   "T": 8,
+   "n": 5,
+   "spike_mean": 97.008,
+   "spike_pub_mean": 97.008,
+   "gated_pub_mean": 98.626,
+   "sn1_maxdiff_vs_pub": 2.989477040915567e-09,
+   "gated_after_mean": 98.63,
+   "gated_after_diff": 0.003999999999990678,
+   "gated_after_maxrun_diff": 0.01999999999999602
+  }
+ ],
+ "verdict": {
+  "after": "REPRODUCES"
+ },
+ "tolerance_pp": 0.13
+}
