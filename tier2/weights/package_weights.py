@@ -97,7 +97,6 @@ DD = os.path.expanduser('~/mnt/d')
 REPL = {
     'thesis_replication_a100': (f'{DD}/Research/SNN-for-ImageRecognition/New folder/SNN-ImageRecognition-Experiment/checkpoints', 'replication_a100'),
     'thesis_t4_third_platform': (f'{DD}/New folder/SNN-Training-MR604-20260831T220202Z-1-001/SNN-Training-MR604/checkpoints', 't4_third_platform'),
-    'thesis_quarantined_a100_17aug': (f'{DD}/New folder/MR604-20260831T220245Z-1-001/MR604/checkpoints', 'quarantined_a100_17aug'),
 }
 for set_, (folder, rdir) in REPL.items():
     if os.path.isdir(folder):

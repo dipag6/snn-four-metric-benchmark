@@ -1,0 +1,171 @@
+left out of energy questions (energy_comparable = False in the record): 108 records
+records: 1285 (SNN 1144); configurations: 271, with >= 3 networks: 242
+
+====================================================================================================
+Q1  SEED: per-network crossover E*_AC (pJ) against the 8-bit baseline
+====================================================================================================
+configurations with a crossover for every network: 144; with no crossover for at least one network: 98
+CV of E*_AC across networks: median 3.25%, max 14.03%; 95% CI half-width / mean: median 4.62%, max 34.84%
+
+Headline sets (STBP T=4, the ICETE Table III grids, plus the other MNIST grids and five-seed CIFAR-10):
+  mnist    results/primary_rtx5070                  n=3 X=1.133  SD=0.051  CV=4.51%  95%CI +-0.127 (11.2%)  range 1.089-1.189  per seed: 1.189, 1.089, 1.121
+  fmnist   results/multidataset_rtx5070/fmnist      n=5 X=0.445  SD=0.035  CV=7.89%  95%CI +-0.044 (9.8%)  range 0.408-0.488  per seed: 0.408, 0.449, 0.412, 0.470, 0.488
+  kmnist   results/multidataset_rtx5070/kmnist      n=5 X=0.740  SD=0.021  CV=2.90%  95%CI +-0.027 (3.6%)  range 0.713-0.769  per seed: 0.713, 0.741, 0.727, 0.769, 0.749
+  nmnist   results/multidataset_rtx5070/nmist       n=3 X=1.178  SD=0.165  CV=14.03%  95%CI +-0.410 (34.8%)  range 0.987-1.282  per seed: 0.987, 1.264, 1.282
+  cifar10  results/cifar10_l4                       n=3 X=0.734  SD=0.009  CV=1.25%  95%CI +-0.023 (3.1%)  range 0.724-0.743  per seed: 0.724, 0.743, 0.733
+  cifar100 results/cifar100_l4                      n=3 X=0.574  SD=0.004  CV=0.75%  95%CI +-0.011 (1.9%)  range 0.569-0.577  per seed: 0.577, 0.569, 0.575
+  mnist    results/multidataset_rtx5070/mnist       n=5 X=1.122  SD=0.047  CV=4.22%  95%CI +-0.059 (5.2%)  range 1.075-1.184  per seed: 1.184, 1.075, 1.089, 1.104, 1.161
+  mnist    results/replication_a100                 n=3 X=1.129  SD=0.059  CV=5.21%  95%CI +-0.146 (13.0%)  range 1.077-1.193  per seed: 1.193, 1.077, 1.119
+  mnist    results/t4_third_platform                n=3 X=1.122  SD=0.048  CV=4.30%  95%CI +-0.120 (10.7%)  range 1.066-1.156  per seed: 1.156, 1.066, 1.143
+  cifar10  cifar10 five seeds (L4 + T4)             n=5 X=0.735  SD=0.008  CV=1.14%  95%CI +-0.010 (1.4%)  range 0.724-0.744  per seed: 0.724, 0.743, 0.731, 0.733, 0.744
+
+P1 (95% CI half-width < 5% of mean, STBP T=4, every Table III dataset): FAILS; mnist 11.2%, fmnist 9.8%, kmnist 3.6%, nmnist 34.8%, cifar10 3.1%, cifar100 1.9%
+
+[exploratory E2] membrane-state boundary per seed, MNIST STBP T=4, primary grid:
+  E_AC=0.9: at mean N_SOP 0.979 pJ; per seed 1.163, 0.831, 0.944; CV 17.3% (E*_AC CV 4.5%)
+  E_AC=1.0: at mean N_SOP 0.557 pJ; per seed 0.761, 0.391, 0.518; CV 33.7% (E*_AC CV 4.5%)
+  E_AC=1.1: at mean N_SOP 0.134 pJ; per seed 0.359, -0.048, 0.091; CV 154.1% (E*_AC CV 4.5%)
+
+====================================================================================================
+Q2  PLATFORM: MNIST grid on RTX 5070, A100 and T4 (seeds 42, 123, 789)
+====================================================================================================
+  stbp rate T=4      seed CV(RTX) 4.4% | RTX 5070: N_SOP +0.0%, X 1.133  A100: N_SOP +0.4%, X 1.129  T4: N_SOP +1.0%, X 1.122 | G1 verdict differs: False; energy sign differs: False
+  stbp rate T=8      seed CV(RTX) 4.1% | RTX 5070: N_SOP +0.0%, X 0.504  A100: N_SOP -0.9%, X 0.509  T4: N_SOP +0.1%, X 0.504 | G1 verdict differs: False; energy sign differs: False
+  stbp rate T=16     seed CV(RTX) 4.6% | RTX 5070: N_SOP +0.0%, X 0.236  A100: N_SOP +0.7%, X 0.234  T4: N_SOP -0.2%, X 0.236 | G1 verdict differs: False; energy sign differs: False
+  qcfs rate T=2      seed CV(RTX) 5.9% | RTX 5070: N_SOP +0.0%, X 1.295  A100: N_SOP -3.1%, X 1.340  T4: N_SOP -1.1%, X 1.310 | G1 verdict differs: False; energy sign differs: False
+  qcfs rate T=4      seed CV(RTX) 5.3% | RTX 5070: N_SOP +0.0%, X 0.781  A100: N_SOP +1.9%, X 0.765  T4: N_SOP +2.4%, X 0.762 | G1 verdict differs: False; energy sign differs: False
+  qcfs rate T=8      seed CV(RTX) 7.1% | RTX 5070: N_SOP +0.0%, X 0.313  A100: N_SOP +0.0%, X 0.313  T4: N_SOP -1.0%, X 0.317 | G1 verdict differs: False; energy sign differs: False
+  qcfs direct T=2    seed CV(RTX) 6.9% | RTX 5070: N_SOP +0.0%, X none  A100: N_SOP -3.7%, X none  T4: N_SOP -2.1%, X none | G1 verdict differs: False; energy sign differs: False
+  qcfs direct T=4    seed CV(RTX) 6.5% | RTX 5070: N_SOP +0.0%, X none  A100: N_SOP +1.8%, X none  T4: N_SOP +2.7%, X none | G1 verdict differs: False; energy sign differs: False
+  qcfs direct T=8    seed CV(RTX) 8.0% | RTX 5070: N_SOP +0.0%, X none  A100: N_SOP +0.1%, X none  T4: N_SOP -0.9%, X none | G1 verdict differs: False; energy sign differs: False
+
+P2 (T4 mean E*_AC of STBP T=4 within 3% of RTX): HOLDS (RTX 1.133, A100 1.129, T4 1.122; T4 vs RTX -1.02%)
+  NOTE: the T4 grid's 2685-style crossover (1.1203) was printed during loader validation, before this script ran.
+  same network seed across three platforms: N_SOP max/min - 1: median 3.2%, max 7.6% (n = 27 seed-configurations)
+
+====================================================================================================
+Q3  G1 VERDICT STABILITY across networks of one configuration
+====================================================================================================
+  E_AC = 0.9 pJ: 242 configurations; unanimous pass 235, unanimous fail 6, split 1 (split on the rate condition alone: 1)
+      split: cifar10/cifar10_rtx5070_lxt/cifar10: qcfs L=2 T=16 rate      1/3 pass; mean margin +1.5%; per network +3.4%, -0.7%, +2.0%
+  E_AC = 1.89 pJ: 242 configurations; unanimous pass 210, unanimous fail 29, split 3 (split on the rate condition alone: 1)
+      split: cifar10/cifar10_rtx5070_lxt_gated/cifar10: qcfs L=2 T=8 direct [gated] 1/3 pass; mean margin -1.8%; per network -0.7%, -1.7%, -2.9%
+      split: fmnist/fmnist_rtx5070_lxt/fmnist: qcfs L=4 T=8 direct        6/10 pass; mean margin -27.2%; per network -25.4%, -25.3%, -27.6%, -26.6%, -26.3%, -25.8%, -28.9%, -27.2%, -29.7%, -29.7%
+      split: fmnist/lxt_cpu/fmnist: qcfs L=4 T=8 direct                   3/5 pass; mean margin -28.2%; per network -27.7%, -33.0%, -23.6%, -30.2%, -26.3%
+
+P3 (splits only where |mean margin| < 10%): FAILS; splits with |margin| >= 10%: 2
+      fmnist/fmnist_rtx5070_lxt/fmnist: qcfs L=4 T=8 direct  mean margin -27.2%
+      fmnist/lxt_cpu/fmnist: qcfs L=4 T=8 direct  mean margin -28.2%
+
+====================================================================================================
+Q4  G2 SCREEN RELIABILITY
+====================================================================================================
+(a) analytic, normal accuracies, three seeds: P(pass) = 1 - exp(-1/sigma^2)
+     sigma 0.3 pp: P(pass, 3 seeds) 1.000
+     sigma 0.5 pp: P(pass, 3 seeds) 0.982
+     sigma 0.7 pp: P(pass, 3 seeds) 0.870
+     sigma 0.8 pp: P(pass, 3 seeds) 0.790
+     sigma 0.9 pp: P(pass, 3 seeds) 0.709
+     sigma 1.0 pp: P(pass, 3 seeds) 0.632
+     sigma 1.1 pp: P(pass, 3 seeds) 0.562
+     sigma 1.2 pp: P(pass, 3 seeds) 0.501
+     sigma 1.3 pp: P(pass, 3 seeds) 0.447
+     sigma 1.5 pp: P(pass, 3 seeds) 0.359
+     sigma 2.0 pp: P(pass, 3 seeds) 0.221
+     sigma 0.3 pp: P(pass, 3 seeds then 5 on escalation) 1.000
+     sigma 0.5 pp: P(pass, 3 seeds then 5 on escalation) 0.998
+     sigma 0.7 pp: P(pass, 3 seeds then 5 on escalation) 0.949
+     sigma 0.8 pp: P(pass, 3 seeds then 5 on escalation) 0.887
+     sigma 0.9 pp: P(pass, 3 seeds then 5 on escalation) 0.810
+     sigma 1.0 pp: P(pass, 3 seeds then 5 on escalation) 0.730
+     sigma 1.1 pp: P(pass, 3 seeds then 5 on escalation) 0.650
+     sigma 1.2 pp: P(pass, 3 seeds then 5 on escalation) 0.577
+     sigma 1.3 pp: P(pass, 3 seeds then 5 on escalation) 0.514
+     sigma 1.5 pp: P(pass, 3 seeds then 5 on escalation) 0.405
+     sigma 2.0 pp: P(pass, 3 seeds then 5 on escalation) 0.243
+     coin flip: sigma 1.201 pp (three seeds), 1.32 pp (with escalation)
+
+(b) empirical: Fashion-MNIST L x T cells, five CPU-evaluated + ten RTX-evaluated networks
+   L=2 T=2 direct n=15 acc  89.64 SD15  0.50 pp -> pass; screen passes 100.0%; disagrees   0.0% (normal model with SD15: passes 99.9%)
+   L=2 T=2 rate   n=15 acc  51.71 SD15  1.81 pp -> fail; screen passes  24.2%; disagrees  24.2% (normal model with SD15: passes 29.1%)
+   L=2 T=4 direct n=15 acc  90.05 SD15  0.59 pp -> pass; screen passes 100.0%; disagrees   0.0% (normal model with SD15: passes 98.8%)
+   L=2 T=4 rate   n=15 acc  50.41 SD15  3.33 pp -> fail; screen passes   7.6%; disagrees   7.6% (normal model with SD15: passes 9.0%)
+   L=2 T=8 direct n=15 acc  87.92 SD15  1.18 pp -> fail; screen passes  58.7%; disagrees  58.7% (normal model with SD15: passes 59.3%)
+   L=2 T=8 rate   n=15 acc  54.47 SD15  4.51 pp -> fail; screen passes   4.3%; disagrees   4.3% (normal model with SD15: passes 4.9%)
+   L=4 T=2 direct n=15 acc  82.28 SD15  1.25 pp -> fail; screen passes  46.4%; disagrees  46.4% (normal model with SD15: passes 54.7%)
+   L=4 T=2 rate   n=15 acc  58.85 SD15  2.04 pp -> fail; screen passes  12.5%; disagrees  12.5% (normal model with SD15: passes 23.2%)
+   L=4 T=4 direct n=15 acc  89.33 SD15  0.52 pp -> pass; screen passes 100.0%; disagrees   0.0% (normal model with SD15: passes 99.7%)
+   L=4 T=4 rate   n=15 acc  64.38 SD15  2.41 pp -> fail; screen passes  16.0%; disagrees  16.0% (normal model with SD15: passes 17.0%)
+   L=4 T=8 direct n=15 acc  90.14 SD15  0.42 pp -> pass; screen passes 100.0%; disagrees   0.0% (normal model with SD15: passes 100.0%)
+   L=4 T=8 rate   n=15 acc  68.92 SD15  2.02 pp -> fail; screen passes  52.4%; disagrees  52.4% (normal model with SD15: passes 24.0%)
+   L=8 T=2 direct n=15 acc  71.68 SD15  3.18 pp -> fail; screen passes   7.0%; disagrees   7.0% (normal model with SD15: passes 9.9%)
+   L=8 T=2 rate   n=15 acc  47.73 SD15  3.85 pp -> fail; screen passes   5.4%; disagrees   5.4% (normal model with SD15: passes 6.8%)
+   L=8 T=4 direct n=15 acc  82.87 SD15  2.36 pp -> fail; screen passes  23.3%; disagrees  23.3% (normal model with SD15: passes 17.6%)
+   L=8 T=4 rate   n=15 acc  51.88 SD15  4.75 pp -> fail; screen passes   2.0%; disagrees   2.0% (normal model with SD15: passes 4.5%)
+   L=8 T=8 direct n=15 acc  89.43 SD15  0.72 pp -> pass; screen passes  96.9%; disagrees   3.1% (normal model with SD15: passes 94.0%)
+   L=8 T=8 rate   n=15 acc  63.33 SD15  3.04 pp -> fail; screen passes   6.3%; disagrees   6.3% (normal model with SD15: passes 10.7%)
+   mean disagreement over the 18 cells: 14.9%
+   accuracies of the cell L=4 T=8 rate (sorted): 67.06, 67.44, 67.48, 67.53, 67.75, 67.80, 68.16, 68.30, 68.37, 68.51, 69.37, 69.53, 69.54, 72.96, 74.02
+
+P4: near-limit cells (|SD15 - 1| <= 0.3): 3; any disagreeing > 20%: True. Cells with SD15 < 0.5: 2; all disagreeing < 5%: True. -> HOLDS
+
+====================================================================================================
+Q5  OPERATION COUNT: zero-padding fan-out, uniform spike positions (exact for 2 x 2 maps)
+====================================================================================================
+  cnn28: conv1 (28x28) 0.953, conv2 (14x14) 0.907
+  cnn34: conv1 (34x34) 0.961, conv2 (17x17) 0.923
+  vgg32: conv1 (32x32) 0.959, conv2 (16x16) 0.918, conv3 (8x8) 0.840, conv4 (8x8) 0.840, conv5 (4x4) 0.694, conv6 (4x4) 0.694, conv7 (2x2) 0.444, conv8 (2x2) 0.444
+  mnist    STBP T= 4 n=3: N_SOP over-stated by 8.5% (2x2-map share of SOPs: 0.0%); E*_AC 1.133 -> 1.230 pJ (SNN corrected, dense baseline; +8.5%); 2x2 layers only (exact): 1.133 (+0.0%); [exploratory, both corrected] 1.129 pJ (-0.4%)
+  mnist    STBP T= 8 n=3: N_SOP over-stated by 8.4% (2x2-map share of SOPs: 0.0%); E*_AC 0.504 -> 0.547 pJ (SNN corrected, dense baseline; +8.4%); 2x2 layers only (exact): 0.504 (+0.0%); [exploratory, both corrected] 0.502 pJ (-0.5%)
+  mnist    STBP T=16 n=3: N_SOP over-stated by 8.3% (2x2-map share of SOPs: 0.0%); E*_AC 0.236 -> 0.255 pJ (SNN corrected, dense baseline; +8.3%); 2x2 layers only (exact): 0.236 (+0.0%); [exploratory, both corrected] 0.234 pJ (-0.5%)
+  fmnist   STBP T= 4 n=5: N_SOP over-stated by 8.7% (2x2-map share of SOPs: 0.0%); E*_AC 0.445 -> 0.484 pJ (SNN corrected, dense baseline; +8.7%); 2x2 layers only (exact): 0.445 (+0.0%); [exploratory, both corrected] 0.445 pJ (-0.2%)
+  fmnist   STBP T= 8 n=5: N_SOP over-stated by 8.6% (2x2-map share of SOPs: 0.0%); E*_AC 0.215 -> 0.234 pJ (SNN corrected, dense baseline; +8.6%); 2x2 layers only (exact): 0.215 (+0.0%); [exploratory, both corrected] 0.215 pJ (-0.3%)
+  fmnist   STBP T=16 n=5: N_SOP over-stated by 8.5% (2x2-map share of SOPs: 0.0%); E*_AC 0.106 -> 0.115 pJ (SNN corrected, dense baseline; +8.5%); 2x2 layers only (exact): 0.106 (+0.0%); [exploratory, both corrected] 0.105 pJ (-0.4%)
+  kmnist   STBP T= 4 n=5: N_SOP over-stated by 8.7% (2x2-map share of SOPs: 0.0%); E*_AC 0.740 -> 0.804 pJ (SNN corrected, dense baseline; +8.7%); 2x2 layers only (exact): 0.740 (+0.0%); [exploratory, both corrected] 0.738 pJ (-0.2%)
+  kmnist   STBP T= 8 n=5: N_SOP over-stated by 8.6% (2x2-map share of SOPs: 0.0%); E*_AC 0.329 -> 0.357 pJ (SNN corrected, dense baseline; +8.6%); 2x2 layers only (exact): 0.329 (+0.0%); [exploratory, both corrected] 0.328 pJ (-0.3%)
+  kmnist   STBP T=16 n=5: N_SOP over-stated by 8.6% (2x2-map share of SOPs: 0.0%); E*_AC 0.154 -> 0.167 pJ (SNN corrected, dense baseline; +8.6%); 2x2 layers only (exact): 0.154 (+0.0%); [exploratory, both corrected] 0.153 pJ (-0.3%)
+  nmnist   STBP T= 4 n=3: N_SOP over-stated by 6.1% (2x2-map share of SOPs: 0.0%); E*_AC 1.178 -> 1.250 pJ (SNN corrected, dense baseline; +6.1%); 2x2 layers only (exact): 1.178 (+0.0%); [exploratory, both corrected] 1.167 pJ (-1.0%)
+  nmnist   STBP T= 8 n=3: N_SOP over-stated by 6.2% (2x2-map share of SOPs: 0.0%); E*_AC 0.729 -> 0.774 pJ (SNN corrected, dense baseline; +6.2%); 2x2 layers only (exact): 0.729 (+0.0%); [exploratory, both corrected] 0.723 pJ (-0.9%)
+  nmnist   STBP T=16 n=3: N_SOP over-stated by 6.2% (2x2-map share of SOPs: 0.0%); E*_AC 0.407 -> 0.432 pJ (SNN corrected, dense baseline; +6.2%); 2x2 layers only (exact): 0.407 (+0.0%); [exploratory, both corrected] 0.404 pJ (-0.9%)
+  cifar10  STBP T= 4 n=3: N_SOP over-stated by 26.7% (2x2-map share of SOPs: 10.5%); E*_AC 0.734 -> 0.930 pJ (SNN corrected, dense baseline; +26.7%); 2x2 layers only (exact): 0.779 (+6.2%); [exploratory, both corrected] 0.696 pJ (-5.1%)
+  cifar10  STBP T= 8 n=3: N_SOP over-stated by 30.1% (2x2-map share of SOPs: 15.1%); E*_AC 0.382 -> 0.497 pJ (SNN corrected, dense baseline; +30.1%); 2x2 layers only (exact): 0.417 (+9.1%); [exploratory, both corrected] 0.372 pJ (-2.5%)
+  cifar10  STBP T=16 n=3: N_SOP over-stated by 30.2% (2x2-map share of SOPs: 15.8%); E*_AC 0.200 -> 0.260 pJ (SNN corrected, dense baseline; +30.2%); 2x2 layers only (exact): 0.219 (+9.7%); [exploratory, both corrected] 0.195 pJ (-2.5%)
+  cifar100 STBP T= 4 n=3: N_SOP over-stated by 27.4% (2x2-map share of SOPs: 9.7%); E*_AC 0.574 -> 0.731 pJ (SNN corrected, dense baseline; +27.4%); 2x2 layers only (exact): 0.607 (+5.7%); [exploratory, both corrected] 0.547 pJ (-4.6%)
+  cifar100 STBP T= 8 n=3: N_SOP over-stated by 27.6% (2x2-map share of SOPs: 9.7%); E*_AC 0.294 -> 0.375 pJ (SNN corrected, dense baseline; +27.6%); 2x2 layers only (exact): 0.311 (+5.7%); [exploratory, both corrected] 0.281 pJ (-4.5%)
+  cifar100 STBP T=16 n=3: N_SOP over-stated by 29.0% (2x2-map share of SOPs: 11.6%); E*_AC 0.152 -> 0.196 pJ (SNN corrected, dense baseline; +29.0%); 2x2 layers only (exact): 0.162 (+6.9%); [exploratory, both corrected] 0.147 pJ (-3.4%)
+
+P5 (MNIST STBP T=4: operation-count bound > seed CI half-width): FAILS (8.5% vs 11.2%)
+
+[exploratory] does the correction move a verdict at a published constant? (STBP, Table III grids)
+    cifar10 STBP T=4 at 0.9 pJ: SNN cheaper? False -> True (E*_AC 0.734 -> 0.930; 2x2 layers only 0.779)
+    configurations with a per-layer breakdown and a crossover for every network: 80; bracket class changed by the correction: {'below->inside': 1}
+
+====================================================================================================
+Q6  CONSTANT: where each configuration's mean crossover lies relative to 0.9-1.89 pJ
+====================================================================================================
+  below 0.9 (8-bit cheaper at both)              124   by dataset: {'cifar10': 38, 'cifar100': 12, 'fmnist': 30, 'kmnist': 11, 'mnist': 31, 'nmnist': 2}
+  never cheaper (for at least one network)        98   by dataset: {'cifar10': 17, 'cifar100': 1, 'fmnist': 28, 'kmnist': 16, 'mnist': 36}
+  inside the bracket (constant decides)           20   by dataset: {'cifar10': 1, 'kmnist': 4, 'mnist': 14, 'nmnist': 1}
+  configurations whose networks straddle a published constant (seed decides the verdict there): 2
+      kmnist/lxt_cpu/kmnist: qcfs L=2 T=2 rate                     at 0.9 pJ: networks range 0.869-0.992
+      kmnist/multidataset_rtx5070/kmnist: qcfs L=2 T=2 rate        at 0.9 pJ: networks range 0.870-0.993
+  [exploratory E4] 'never cheaper' configurations if residual MACs cost 0.2875 pJ (8-bit): {'below 0.9': 77, 'inside': 16, 'above 1.89': 4, 'still never cheaper': 1}
+
+====================================================================================================
+Q7  BUDGET for STBP T=4 against 8-bit (relative range of E*_AC each source spans)
+====================================================================================================
+  mnist    constant bracket 110.0%; operation count 8.5%; seed (95% CI) 25.2%; platform 1.0%   ranking: constant bracket > seed (95% CI) > operation count > platform
+  fmnist   constant bracket 110.0%; operation count 8.7%; seed (95% CI) 21.7%   ranking: constant bracket > seed (95% CI) > operation count
+  kmnist   constant bracket 110.0%; operation count 8.7%; seed (95% CI) 7.5%   ranking: constant bracket > operation count > seed (95% CI)
+  nmnist   constant bracket 110.0%; operation count 6.1%; seed (95% CI) 107.0%   ranking: constant bracket > seed (95% CI) > operation count
+  cifar10  constant bracket 110.0%; operation count 26.7%; seed (95% CI) 6.4%   ranking: constant bracket > operation count > seed (95% CI)
+  cifar100 constant bracket 110.0%; operation count 27.4%; seed (95% CI) 3.8%   ranking: constant bracket > operation count > seed (95% CI)
+
+P6 (constant > operation count > seed and platform, every dataset): FAILS
+
+====================================================================================================
+PREDICTIONS: P1 failed, P2 held, P3 failed, P4 held, P5 failed, P6 failed
+
+[exploratory E5] G1 with the margin of whichever condition decides it (rate, or energy for direct coding)
+  E_AC = 0.9: configurations within 5% of the deciding threshold 1, of which split 1; splits beyond 5%: 0
+  E_AC = 1.89: configurations within 5% of the deciding threshold 6, of which split 3; splits beyond 5%: 0

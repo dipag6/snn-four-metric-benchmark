@@ -39,19 +39,18 @@ The benchmark (U4M-T) reports four metrics for every configuration (top-1 accura
 | `results/t4_arms` | NVIDIA T4 (Colab) | Section 4.8 arms A, B and D; Section 4.3 second five-seed 4-bit escalation (`_quant_escalation.json`) |
 | `results/t4_ltsweep` | NVIDIA T4 (Colab), inference only | Tables 4.6, F.9, F.10 |
 | `results/arms_rtx5070/pooling_bias.md` | RTX 5070 Laptop | Table F.15 |
-| `results/quarantined_a100_17aug` | A100-SXM4-40GB | none (invalidated run, Section 3.16) |
 
 The T4 networks are a separate training of the grid: the training history stored in each file of `results/t4_third_platform` matches neither the RTX 5070 grid nor the A100 replication. The quantisation-depth matrix (`results/t4_ltsweep`) and the second 4-bit escalation reuse those networks; the escalation adds two further conventional baselines at seeds 456 and 1337. No latency from a T4 run is used (gate G3).
 
-`results/quarantined_a100_17aug` is the first A100 replication attempt. Its spike counter also counted the latency benchmark's noise inputs, so its spike rates, energies and gate verdicts are wrong (thesis Section 3.16). It is kept so the fault can be checked, and no figure in the thesis uses it.
+The first A100 replication attempt (17 August 2026) is not in the v1.1 tree. Its spike counter also counted the latency benchmark's noise inputs, so its spike rates, energies and gate verdicts are invalid (thesis Section 3.16), and no reported figure uses it. Its records remain in the v1.0 tag (`results/quarantined_a100_17aug`) so the fault can be checked.
 
 Check value: the mean `edp_th` of `results/primary_rtx5070/stbp_T4_s*.json` is 6.9968 (thesis Table F.3: 6.997).
 
-Trained weights are not in the git tree. The v1.1 release carries the weights of 308 networks as three assets, every network whose final checkpoint could be found, from the thesis grids and their A100 and T4 replications to the networks trained for the journal paper. Each file was matched to its per-run record before release, by the training history stored in both wherever the record has one. [`docs/WEIGHTS.md`](docs/WEIGHTS.md) lists what is released, how each file was checked, and the 72 networks whose weights did not survive: 20 of the 48 networks of the published CIFAR grids, lost to a fault in synchronising the project archive with Google Drive, and 52 networks trained on Colab for the journal paper without a copy to Drive. Three more CIFAR checkpoints stop short of their final epoch (CIFAR-10 `qcfs_T2_s42` at epoch 98 and `qcfs_T4_s456` at epoch 113, CIFAR-100 `qcfs_T2_s789` at epoch 52, of 120) and are not released. Every record was written when its network finished training, so no reported number depends on the missing files. `tier2/weights/check_weights.py` checks downloaded assets against the manifest and the records.
+Trained weights are not in the git tree. The v1.1 release carries the weights of 287 networks as three assets, every network of a valid run whose final checkpoint could be found, from the thesis grids and their A100 and T4 replications to the networks trained for the journal paper. Each file was matched to its per-run record before release, by the training history stored in both wherever the record has one. [`docs/WEIGHTS.md`](docs/WEIGHTS.md) lists what is released, how each file was checked, and the 72 networks whose weights did not survive: 20 of the 48 networks of the published CIFAR grids, lost to a fault in synchronising the project archive with Google Drive, and 52 networks trained on Colab for the journal paper without a copy to Drive. Three more CIFAR checkpoints stop short of their final epoch (CIFAR-10 `qcfs_T2_s42` at epoch 98 and `qcfs_T4_s456` at epoch 113, CIFAR-100 `qcfs_T2_s789` at epoch 52, of 120) and are not released. Every record was written when its network finished training, so no reported number depends on the missing files. `tier2/weights/check_weights.py` checks downloaded assets against the manifest and the records.
 
 ## v1.1: experiments added for the journal paper
 
-The journal paper *Two Mechanisms Behind the Residual Accuracy Loss in ANN-to-SNN Conversion* adds experiments
+The journal paper *Two Mechanisms of Residual Accuracy Loss in ANN-to-SNN Conversion: Quantisation-Depth Mismatch and Spike-Domain Max Pooling* adds experiments
 that were run after the thesis was submitted. Their code is in `tier2/` and their per-run records in
 `results_v1_1/`. `tier2/PREDICTIONS.md`, `tier2/PREDICTIONS_tier3.md` and `tier2/PREDICTIONS_tier3D.md` are the
 predictions written before those runs, reproduced unchanged, and `tier2/RESULTS_v1_1.md` gives each outcome.
@@ -88,6 +87,15 @@ Accuracy, spike counts and modelled energy depend on the machine only through fl
 most 0.09 pp per network between an L4 and a CPU); latency depends on it heavily, and no latency is compared
 across machines. The energy fields of the average-pooling records are not comparable with the other
 arms (the averaged input to the second convolution is charged as multiply-accumulates) and are not used.
+
+## v1.1: energy-reliability analysis
+
+`analysis/energy_reliability/` re-analyses the records above, with no new training, to measure how reliable the
+benchmark's energy verdicts are: the per-operation energy at which each spiking network matches an 8-bit baseline,
+its spread across seeds and platforms, its sensitivity to the counting and pricing conventions, and the error rates
+of gates G1 and G2. `ANALYSIS_PLAN.md` fixed the questions and predictions before the analysis, and `RESULTS.md`
+gives each outcome. `python analysis/energy_reliability/reliability.py` reproduces every number; the folder's
+README lists the other scripts.
 
 ## Install
 

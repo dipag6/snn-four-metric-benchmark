@@ -1,0 +1,28 @@
+records loaded: 1285
+platforms: {'RTX 5070': 621, 'L4': 150, 'A100': 30, 'T4': 182, 'CPU': 302}
+datasets: {'mnist': 360, 'cifar100': 58, 'cifar10': 223, 'fmnist': 445, 'kmnist': 190, 'nmnist': 9}
+non-ANN records without n_sop: 0 []
+n_mac by dataset: [(('cifar10', 153031680), 223), (('cifar100', 153077760), 58), (('fmnist', 4241152), 445), (('kmnist', 4241152), 190), (('mnist', 4241152), 360), (('nmnist', 6518272), 9)]
+
+== Table II (primary_rtx5070): mean N_SOP, E@0.9, E@1.89 (uJ)
+  stbp  rate   T= 4 n=3 N_SOP=1,077,410  E0.9=0.970  E1.89=2.036  acc=99.29
+  stbp  rate   T= 8 n=3 N_SOP=2,421,179  E0.9=2.179  E1.89=4.576  acc=99.31
+  stbp  rate   T=16 n=3 N_SOP=5,180,625  E0.9=4.663  E1.89=9.791  acc=99.36
+  qcfs  rate   T= 2 n=3 N_SOP=943,646  E0.9=0.849  E1.89=1.783  acc=88.09
+  qcfs  rate   T= 4 n=3 N_SOP=1,564,186  E0.9=1.408  E1.89=2.956  acc=91.43
+  qcfs  rate   T= 8 n=3 N_SOP=3,909,237  E0.9=3.518  E1.89=7.388  acc=93.95
+  qcfs  direct T= 2 n=3 N_SOP=686,410  E0.9=2.695  E1.89=3.375  acc=98.39
+  qcfs  direct T= 4 n=3 N_SOP=1,233,764  E0.9=5.265  E1.89=6.486  acc=97.87
+  qcfs  direct T= 8 n=3 N_SOP=3,389,884  E0.9=11.360  E1.89=14.716  acc=96.99
+  crossover STBP T4 results/primary_rtx5070: E_q/mean N_SOP = 1.1317 pJ (n=3)
+  crossover STBP T4 results/replication_a100: E_q/mean N_SOP = 1.1273 pJ (n=3)
+  crossover STBP T4 results/t4_third_platform: E_q/mean N_SOP = 1.1203 pJ (n=3)
+
+== Table III: N_SOP (M) and crossover of STBP T4; top-layer rate of STBP T16 and G1 at 1.89
+  mnist    results/primary_rtx5070                    seeds=3/3 Eq=1.219 NSOP=1.08M  X=1.132  top16=0.194  G1@1.89 pass=[False, False, False]
+  fmnist   results/multidataset_rtx5070/fmnist        seeds=5/5 Eq=1.219 NSOP=2.75M  X=0.443  top16=0.241  G1@1.89 pass=[False, False, False, False, False]
+  kmnist   results/multidataset_rtx5070/kmnist        seeds=5/5 Eq=1.219 NSOP=1.65M  X=0.739  top16=0.206  G1@1.89 pass=[False, False, False, False, False]
+  nmnist   results/multidataset_rtx5070/nmist         seeds=3/3 Eq=1.874 NSOP=1.61M  X=1.161  top16=0.204  G1@1.89 pass=[False, False, False]
+  cifar10  results/cifar10_l4                         seeds=3/3 Eq=43.997 NSOP=59.98M  X=0.734  top16=0.144  G1@1.89 pass=[True, True, True]
+  cifar100 results/cifar100_l4                        seeds=3/3 Eq=44.010 NSOP=76.71M  X=0.574  top16=0.269  G1@1.89 pass=[False, False, False]
+  mnist    results/multidataset_rtx5070/mnist         seeds=5/5 Eq=1.219 NSOP=1.09M  X=1.121  top16=0.193  G1@1.89 pass=[False, False, False, False, False]

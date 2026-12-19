@@ -33,5 +33,8 @@ run.
 | `docs/RELEASE_NOTES_v1.1.md` | release text |
 | `docs/WEIGHTS.md`, `docs/weights/weights_manifest.jsonl`, `docs/weights/SHA256SUMS.txt` | the trained weights released as assets: what is in them, how each file was matched to its record, and the networks whose weights were lost |
 | `tier2/weights/check_weights.py`, `tier2/weights/package_weights.py` | checks downloaded weight assets against the manifest and the records; the script that selected and packaged them |
+| `analysis/energy_reliability/` | the energy-reliability analysis of these records and the v1.0 records: the plan fixed before it (19 Dec 2026, 09:15 UTC), the scripts, their output, three figures and the results; see its `README.md` |
 
-Release assets (not in the git tree): `MR604_v1.1_weights_mnist_family.zip` (259 networks, 453 MB), `MR604_v1.1_weights_cifar10.zip` (31 networks, 1.19 GB) and `MR604_v1.1_weights_cifar100.zip` (18 networks, 692 MB). Not included anywhere: the operational logs of the cloud sessions.
+Removed from the tree: `results/quarantined_a100_17aug`, the first A100 replication attempt (17 Aug 2026), whose spike counter also counted the latency benchmark's noise inputs. No reported figure uses it, and it remains in the v1.0 tag.
+
+Release assets (not in the git tree): `MR604_v1.1_weights_mnist_family.zip` (238 networks, 417 MB), `MR604_v1.1_weights_cifar10.zip` (31 networks, 1.19 GB) and `MR604_v1.1_weights_cifar100.zip` (18 networks, 692 MB). Not included anywhere: the operational logs of the cloud sessions.

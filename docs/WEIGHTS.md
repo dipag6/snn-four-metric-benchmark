@@ -1,11 +1,11 @@
 # Trained weights (v1.1)
 
-The v1.1 release carries the trained weights of 308 networks as three release assets. They are not in the git tree. Every network whose final checkpoint could be found is included, from the thesis grids and their replications to the networks trained for the journal paper.
+The v1.1 release carries the trained weights of 287 networks as three release assets. They are not in the git tree. Every network of a valid run whose final checkpoint could be found is included, from the thesis grids and their replications to the networks trained for the journal paper.
 
 | Asset | Networks | Size |
 |---|---|---|
-| `MR604_v1.1_weights_mnist_family.zip` | 259 | 453 MB |
-| `MR604_v1.1_weights_cifar10.zip` | 31 | 1.18 GB |
+| `MR604_v1.1_weights_mnist_family.zip` | 238 | 417 MB |
+| `MR604_v1.1_weights_cifar10.zip` | 31 | 1.19 GB |
 | `MR604_v1.1_weights_cifar100.zip` | 18 | 692 MB |
 
 Each file holds the network's state dict (`model`), the run configuration (`cfg`), the index of the last epoch (`epoch`) and the per-epoch training history (`history`). The optimiser and scheduler state were dropped. The rate-regularised networks also keep `lam` and `target`, the weight and target of the rate penalty.
@@ -16,7 +16,7 @@ To use a network, load its file with `torch.load(path, map_location="cpu", weigh
 
 ## How each file was tied to its record
 
-Every released network finished training (its last epoch is the configured last epoch and its history has one entry per epoch) and has finite weights. 283 of the 308 were matched to their per-run record by the training history stored in both: the train loss, train accuracy, test accuracy and learning rate agree at every epoch to full floating-point precision, which ties each file to the run that wrote its record. For the 131 QCFS sources among them, the learned clipping thresholds also equal the record's `qcfs_lambdas` to float32 precision.
+Every released network finished training (its last epoch is the configured last epoch and its history has one entry per epoch) and has finite weights. 262 of the 287 were matched to their per-run record by the training history stored in both: the train loss, train accuracy, test accuracy and learning rate agree at every epoch to full floating-point precision, which ties each file to the run that wrote its record. For the 122 QCFS sources among them, the learned clipping thresholds also equal the record's `qcfs_lambdas` to float32 precision.
 
 The other 25 have a record without a history, or no per-run record at all. The manifest flags each one with the weaker check used:
 
@@ -37,7 +37,6 @@ Final test accuracy is not used as the test where a history exists. For rate-cod
 | second training of the MNIST primary grid | A100 (Colab) | 21 | thesis Tables F.5–F.8, F.16; paper Sec. 6.3 |
 | third training of the MNIST primary grid | T4 (Colab) | 21 | thesis Tables 4.6, F.9, F.10, F.13; paper Secs. 4.1, 6.1, 6.3 |
 | T4 diagnostic arms (G2 escalation seeds 1011 and 2027, rate-regularised STBP, 4-bit escalation baselines) | T4 (Colab) | 9 | thesis Secs. 4.3, 4.8 |
-| networks of the quarantined first A100 run (no reported figure uses them) | A100 (Colab) | 21 | none (thesis Sec. 3.16 records the fault) |
 | direct training with direct-coded input, T = 8 (MNIST, Fashion-MNIST, KMNIST; 5 seeds) | RTX 5070 Laptop | 15 | paper Sec. 5.5, Table 7 |
 | ten more Fashion-MNIST QCFS sources at each L = 2, 4, 8 | RTX 5070 Laptop | 30 | paper Sec. 4.3 |
 | published CIFAR-10 VGG-11 grid (ANN, QCFS T = 2, 4, 8 at 5 seeds, STBP T = 4, 8, 16 at 3 seeds) | L4 (Colab) | 12 | thesis Tables 4.10, F.17; paper Sec. 7.1 |
@@ -52,6 +51,8 @@ Final test accuracy is not used as the test where a history exists. For rate-cod
 ## What is not released
 
 Three CIFAR checkpoints come from the runs that wrote the records, since their histories are the first epochs of the recorded ones, but they were saved before training ended and so are not the reported networks: CIFAR-10 `qcfs_T2_s42` (epoch 98 of 120) and `qcfs_T4_s456` (epoch 113), and CIFAR-100 `qcfs_T2_s789` (epoch 52).
+
+The 21 networks of the first A100 replication attempt (17 August 2026) are not released either. That run's spike counter also counted the latency benchmark's noise inputs, so its spike rates, energies and gate verdicts are invalid, and no reported figure uses it. Its records were removed from the tree in v1.1 and remain in the v1.0 tag for audit.
 
 72 networks have per-run records but no surviving weights:
 

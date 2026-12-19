@@ -1,0 +1,29 @@
+energy records 1144; configurations with >= 3 networks 242
+
+PP1  8-bit baseline at the measured 0.23 pJ per MAC instead of the quadratic 0.2875 pJ
+  quadratic rule: {'below': 124, 'never': 98, 'inside': 20}
+  measured 0.23 : {'below': 131, 'never': 98, 'inside': 13}
+  class changes : {'inside->below': 7}
+  configurations whose networks straddle a published constant at 0.23 pJ: 5
+      mnist/multidataset_rtx5070/mnist: stbp L=None T=4 rate [spike_max]     at 0.9 pJ: networks 0.860-0.947 (n=5)
+      nmnist/multidataset_rtx5070/nmist: stbp L=None T=4 rate [spike_max]    at 0.9 pJ: networks 0.790-1.026 (n=3)
+      mnist/primary_rtx5070: stbp L=None T=4 rate [spike_max]                at 0.9 pJ: networks 0.871-0.951 (n=3)
+      mnist/replication_a100: stbp L=None T=4 rate [spike_max]               at 0.9 pJ: networks 0.861-0.954 (n=3)
+      mnist/t4_third_platform: stbp L=None T=4 rate [spike_max]              at 0.9 pJ: networks 0.853-0.925 (n=3)
+
+  STBP T=4 (rate-coded input, no residue), crossover per network at 0.2875 and at 0.23 pJ per MAC:
+    mnist    results/primary_rtx5070                seeds [42, 123, 789]: quadratic 1.189, 1.089, 1.121 | 0.23 pJ: 0.951, 0.871, 0.897  mean 0.907 +- 0.101; networks below 0.9 pJ: 2/3
+    mnist    results/multidataset_rtx5070/mnist     seeds [42, 123, 456, 789, 1337]: quadratic 1.184, 1.075, 1.089, 1.104, 1.161 | 0.23 pJ: 0.947, 0.860, 0.871, 0.883, 0.929  mean 0.898 +- 0.047; networks below 0.9 pJ: 3/5
+    mnist    results/replication_a100               seeds [42, 123, 789]: quadratic 1.193, 1.077, 1.119 | 0.23 pJ: 0.954, 0.861, 0.895  mean 0.903 +- 0.117; networks below 0.9 pJ: 2/3
+    mnist    results/t4_third_platform              seeds [42, 123, 789]: quadratic 1.156, 1.066, 1.143 | 0.23 pJ: 0.925, 0.853, 0.914  mean 0.897 +- 0.096; networks below 0.9 pJ: 1/3
+    fmnist   results/multidataset_rtx5070/fmnist    seeds [42, 123, 456, 789, 1337]: quadratic 0.408, 0.449, 0.412, 0.470, 0.488 | 0.23 pJ: 0.326, 0.359, 0.330, 0.376, 0.390  mean 0.356 +- 0.035; networks below 0.9 pJ: 5/5
+    kmnist   results/multidataset_rtx5070/kmnist    seeds [42, 123, 456, 789, 1337]: quadratic 0.713, 0.741, 0.727, 0.769, 0.749 | 0.23 pJ: 0.570, 0.593, 0.581, 0.615, 0.599  mean 0.592 +- 0.021; networks below 0.9 pJ: 5/5
+    nmnist   results/multidataset_rtx5070/nmist     seeds [42, 123, 789]: quadratic 0.987, 1.264, 1.282 | 0.23 pJ: 0.790, 1.011, 1.026  mean 0.942 +- 0.328; networks below 0.9 pJ: 1/3
+    cifar10  results/cifar10_l4                     seeds [42, 123, 789]: quadratic 0.724, 0.743, 0.733 | 0.23 pJ: 0.580, 0.594, 0.587  mean 0.587 +- 0.018; networks below 0.9 pJ: 3/3
+    cifar100 results/cifar100_l4                    seeds [42, 123, 789]: quadratic 0.577, 0.569, 0.575 | 0.23 pJ: 0.462, 0.455, 0.460  mean 0.459 +- 0.009; networks below 0.9 pJ: 3/3
+  relative range spanned by the two baseline conventions (residue-free): 25.0%
+
+PP2  exact operation bound: ops of a spiking layer <= T x its dense MACs
+  layer instances checked 2782, breaches 0; largest ops/(T x MACs) 0.919 (results/cifar100_l4/qcfs_T2_s789.json fc1)
+  records checked in total 1144, breaches 0; largest N_SOP/(T x N_MAC) 0.361 (results_v1_1/fmnist_rtx5070_lxt/fmnist/qcfs_L2_T4_rate_s1001.json)
+  largest recorded per-layer spike rate 0.352 (results_v1_1/cifar100_l4_gated/gatedpool/qcfs_direct_gated_T2_s42.json sn9)
